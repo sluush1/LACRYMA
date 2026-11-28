@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://yqrpmuamk86d" path="res://Code/main.gd" id="1_kln2b"]
 [ext_resource type="PackedScene" uid="uid://cn0bccgn81wnu" path="res://Scenes/battle.tscn" id="2_rgh2o"]
 [ext_resource type="Texture2D" uid="uid://bxyysou2n068b" path="res://Art/mainMenu.png" id="3_kln2b"]
+[ext_resource type="AudioStream" uid="uid://d371foojna2o0" path="res://Sound/Title Screen.wav" id="4_rgh2o"]
 
 [node name="Node2D" type="Node2D" unique_id=1133606947]
 script = ExtResource("1_kln2b")
@@ -20,5 +21,10 @@ offset_right = 718.0
 offset_bottom = 394.0
 theme_override_font_sizes/font_size = 79
 text = "PLAY"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1084022057]
+position = Vector2(454, 243)
+stream = ExtResource("4_rgh2o")
+autoplay = true
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

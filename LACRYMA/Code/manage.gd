@@ -1,13 +1,7 @@
 extends Node
 
 var world: Node = null;
-var map_layers: Array[Array] = []
-var current_node: MapNode = null
-var pending_combat_level: int = 1
-var pending_rewards: Array[RewardType] = []
-enum RewardType {
-	SKILL, UPGRADE, STAT
-}
+
 
 
 
@@ -39,24 +33,3 @@ func stopFighting():
 	tree.current_scene = world
 	world = null
 	
-func has_active_map() -> bool:
-	return not map_layers.is_empty()
-	
-func start_new_run(generated_layers: Array[Array]) -> void:
-	map_layers = generated_layers
-	current_node = map_layers[0][0]
-	current_node.is_cleared = true
-
-func travel_to(edge: MapEdge) -> void:
-	pending_rewards = edge.rewards.duplicate()
-	pending_combat_level = edge.target_node.combat_level
-	current_node = edge.target_node
-	current_node.is_cleared = true
-	
-	var reward_names: Array[String] = []
-	for r in pending_rewards:
-		reward_names.append(RewardType.keys()[r])
-		
-	print("Combat Lv ", pending_combat_level, " | Rewards (", pending_rewards.size(), "): ", ", ".join(reward_names))
-	# Replace with your combat scene transition when ready:
-	# get_tree().change_scene_to_file("res://combat/combat_scene.tscn")

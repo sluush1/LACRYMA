@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://yqrpmuamk86d" path="res://Code/main.gd" id="1_kln2b"]
 [ext_resource type="PackedScene" uid="uid://cn0bccgn81wnu" path="res://Scenes/battle.tscn" id="2_rgh2o"]
 [ext_resource type="Texture2D" uid="uid://bxyysou2n068b" path="res://Art/mainMenu.png" id="3_kln2b"]
-[ext_resource type="AudioStream" uid="uid://d371foojna2o0" path="res://Sound/Title Screen.wav" id="4_rgh2o"]
+[ext_resource type="AudioStream" uid="uid://b3ckc65ghehex" path="res://Sound/Theme.wav" id="4_rgh2o"]
 
 [node name="Node2D" type="Node2D" unique_id=1133606947]
 script = ExtResource("1_kln2b")

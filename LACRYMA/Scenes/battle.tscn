@@ -11,7 +11,6 @@
 [ext_resource type="Script" uid="uid://ckbh21qyitrv5" path="res://Code/turn_label.gd" id="6_upb72"]
 [ext_resource type="Script" uid="uid://cbbxrycbls38w" path="res://Scenes/skill_1.gd" id="6_ww2ai"]
 [ext_resource type="Script" uid="uid://bjonoq7wfd4bu" path="res://Scenes/skill_3.gd" id="8_qeyqd"]
-[ext_resource type="AudioStream" uid="uid://vfg70bomtpc4" path="res://Sound/MCPG_battle.mp3" id="12_rssjf"]
 
 [node name="Node2D" type="Node2D" unique_id=1133606947 node_paths=PackedStringArray("buttonPrint")]
 script = ExtResource("1_f6xt6")
@@ -156,7 +155,6 @@ position = Vector2(910, 125)
 position = Vector2(914, 433)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=61812199]
-stream = ExtResource("12_rssjf")
 autoplay = true
 
 [connection signal="pressed" from="basicButton" to="." method="_on_basic_button_pressed"]

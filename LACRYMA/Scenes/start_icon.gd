@@ -1,9 +1,10 @@
 extends Sprite2D
 var twen := create_tween()
 var map
+var tier = 1
 
 @export var battle: PackedScene
-@export var count: int = 9;
+@export var count: int = 5;
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -25,7 +26,7 @@ func hyde():
 func jekyll():
 	if twen:
 		twen.kill()
-	modulate.a = 1.0
+	modulate.a = 19999999999999.0
 	
 
 

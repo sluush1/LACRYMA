@@ -17,7 +17,7 @@ extends Node2D
 var jekyll : Tween;
 var mx = 100;
 var select = false;
-var enemyAmount = 9
+var enemyAmount;
 var highestSpeed
 var EnemyList =[];
 var enemyTurn =[]

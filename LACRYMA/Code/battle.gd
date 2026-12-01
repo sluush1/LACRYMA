@@ -39,17 +39,17 @@ signal selected;
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	togButtons(true)
-	var list = [shroom,mush,pho,shroom,mush,pho,mush,pho,shroom]
+	var list = [shroom,mush,pho,shroom,mush,pho,shroom,mush,pho]
 	ttext.text = "";
 	while q < enemyAmount:
 		var new_enemy = list[randi_range(0,list.size()-q-1)].instantiate()
-		new_enemy.name = new_enemy.nombre + str(EnemyList.size())
-		EnemyList.append(new_enemy) 
-		tainer.add_child(new_enemy)
-		new_enemy.battle = self;
-		new_enemy.position = spawnPoints.get_child(qi).position
-		q += new_enemy.level
-		qi += 1
+		if q + new_enemy.level <= enemyAmount:
+			EnemyList.append(new_enemy)
+			tainer.add_child(new_enemy)
+			new_enemy.battle = self;
+			new_enemy.position = spawnPoints.get_child(qi).position
+			q += new_enemy.level
+			qi += 1
 	for child in get_children():
 		if "battle" in child:
 			child.battle = self

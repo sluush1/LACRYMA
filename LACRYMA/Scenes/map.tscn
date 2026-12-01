@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://dp56wcxq0oq5b"]
 
-[ext_resource type="Texture2D" uid="uid://bn4d8yv1te3b8" path="res://Art/whill.png" id="1_26yhd"]
 [ext_resource type="Script" uid="uid://blg5nc463xp5g" path="res://Scenes/map.gd" id="1_p3ir5"]
 [ext_resource type="Script" uid="uid://bl0mfhkomc3gq" path="res://Scenes/start_icon.gd" id="2_p3ir5"]
 [ext_resource type="AudioStream" uid="uid://d371foojna2o0" path="res://Sound/Title Screen.wav" id="2_q0mm3"]
+[ext_resource type="Texture2D" uid="uid://c0kc5hyks51ku" path="res://Art/Icon.png" id="3_np2xp"]
 [ext_resource type="PackedScene" uid="uid://cn0bccgn81wnu" path="res://Scenes/battle.tscn" id="4_myvm1"]
 [ext_resource type="Script" uid="uid://bdhx1f7aa44w7" path="res://Scenes/2ndCon.gd" id="6_np2xp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_m61nk"]
+radius = 29.092611
 
 [node name="Map" type="Node2D" unique_id=2047836818]
 script = ExtResource("1_p3ir5")
@@ -21,28 +24,44 @@ mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
 [node name="startIcon" type="Sprite2D" parent="." unique_id=1967913928]
-position = Vector2(590, 43)
-scale = Vector2(9.09375, 9.09375)
-texture = ExtResource("1_26yhd")
+position = Vector2(585, 100)
+scale = Vector2(1.4784373, 1.4784373)
+texture = ExtResource("3_np2xp")
 script = ExtResource("2_p3ir5")
 battle = ExtResource("4_myvm1")
 
 [node name="Area2D" type="Area2D" parent="startIcon" unique_id=1286186745]
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="startIcon/Area2D" unique_id=1619369975]
-polygon = PackedVector2Array(-7.2577286, 10.776632, 0.10997009, 0.5498285, 6.927841, 10.886599)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="startIcon/Area2D" unique_id=1120861569]
+position = Vector2(-1.3527796, -5.4111185)
+shape = SubResource("CircleShape2D_m61nk")
 
 [node name="2ndCon" type="Sprite2D" parent="." unique_id=1939379294]
-position = Vector2(245, 189)
-scale = Vector2(9.09375, 9.09375)
-texture = ExtResource("1_26yhd")
+position = Vector2(502, 218)
+scale = Vector2(1.4784373, 1.4784373)
+texture = ExtResource("3_np2xp")
 script = ExtResource("6_np2xp")
 battle = ExtResource("4_myvm1")
 
 [node name="Area2D" type="Area2D" parent="2ndCon" unique_id=778554003]
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="2ndCon/Area2D" unique_id=487367640]
-polygon = PackedVector2Array(-7.2577286, 10.776632, 0.10997009, 0.5498285, 6.927841, 10.886599)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="2ndCon/Area2D" unique_id=1232836006]
+position = Vector2(-2.0291748, -5.411125)
+shape = SubResource("CircleShape2D_m61nk")
+
+[node name="2ndCon2" type="Sprite2D" parent="." unique_id=1868180141]
+position = Vector2(650, 213.99998)
+scale = Vector2(1.4784373, 1.4784373)
+texture = ExtResource("3_np2xp")
+script = ExtResource("6_np2xp")
+battle = ExtResource("4_myvm1")
+
+[node name="Area2D" type="Area2D" parent="2ndCon2" unique_id=243160228]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="2ndCon2/Area2D" unique_id=1043089121]
+position = Vector2(-2.0291748, -5.411125)
+shape = SubResource("CircleShape2D_m61nk")
 
 [connection signal="input_event" from="startIcon/Area2D" to="startIcon" method="_on_area_2d_input_event"]
 [connection signal="input_event" from="2ndCon/Area2D" to="2ndCon" method="_on_area_2d_input_event"]
+[connection signal="input_event" from="2ndCon2/Area2D" to="2ndCon2" method="_on_area_2d_input_event"]

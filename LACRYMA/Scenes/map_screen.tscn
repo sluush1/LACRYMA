@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://bom8d2ysn2vpa"]
-
-[node name="MapScene" type="Control" unique_id=268688048]
-layout_mode = 3
-anchors_preset = 0

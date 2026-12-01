@@ -1,8 +1,8 @@
 extends Node
 
 var world: Node = null;
-
-
+var teer = 1
+signal end;
 
 
 # Called when the node enters the scene tree for the first time.
@@ -32,4 +32,5 @@ func stopFighting():
 	tree.root.add_child(world)
 	tree.current_scene = world
 	world = null
-	
+	teer += 1
+	end.emit()

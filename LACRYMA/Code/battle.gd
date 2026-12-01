@@ -17,7 +17,7 @@ extends Node2D
 var jekyll : Tween;
 var mx = 100;
 var select = false;
-var enemyAmount;
+var enemyAmount = 9;
 var highestSpeed
 var EnemyList =[];
 var enemyTurn =[]
@@ -169,7 +169,7 @@ func statcolor(stat, target):
 	target.hp.add_theme_color_override("font_color", get(stat))
 
 func endTurn(ent):
-	var change = randi_range(10,100)
+	var change = randi_range(20,100)
 	if ent.stats.has("burned"):
 		ent.health -= change;
 		say(ent.nombre + " took " + str(change) + " damage from burned")
@@ -178,6 +178,8 @@ func endTurn(ent):
 			say(ent.nombre + " is dead.")
 			dead(ent)
 			await interact
+			if tainer.get_child_count() > 0 and phil.health > 0:
+				determineMeter()
 	if is_instance_valid(ent):
 		if ent.stats.has("vitalized"):
 			ent.health += change

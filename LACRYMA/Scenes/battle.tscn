@@ -6,11 +6,11 @@
 [ext_resource type="Texture2D" uid="uid://d4f7k3qdiodcj" path="res://Art/Kinoko.png" id="3_f6xt6"]
 [ext_resource type="Script" uid="uid://c7vcwdta0h0in" path="res://Code/phil_test.gd" id="4_qeyqd"]
 [ext_resource type="PackedScene" uid="uid://mb7m1stsgda7" path="res://Scenes/pholiota.tscn" id="4_upb72"]
-[ext_resource type="Script" uid="uid://jbk71wh1bi5h" path="res://Scenes/basic_button.gd" id="5_lrv64"]
-[ext_resource type="Script" uid="uid://27dn4ppb3c57" path="res://Scenes/skill_2.gd" id="6_lrv64"]
+[ext_resource type="Script" uid="uid://jbk71wh1bi5h" path="res://Code/basic_button.gd" id="5_lrv64"]
+[ext_resource type="Script" uid="uid://27dn4ppb3c57" path="res://Code/skill_2.gd" id="6_lrv64"]
 [ext_resource type="Script" uid="uid://ckbh21qyitrv5" path="res://Code/turn_label.gd" id="6_upb72"]
-[ext_resource type="Script" uid="uid://cbbxrycbls38w" path="res://Scenes/skill_1.gd" id="6_ww2ai"]
-[ext_resource type="Script" uid="uid://bjonoq7wfd4bu" path="res://Scenes/skill_3.gd" id="8_qeyqd"]
+[ext_resource type="Script" uid="uid://cbbxrycbls38w" path="res://Code/skill_1.gd" id="6_ww2ai"]
+[ext_resource type="Script" uid="uid://bjonoq7wfd4bu" path="res://Code/skill_3.gd" id="8_qeyqd"]
 
 [node name="Node2D" type="Node2D" unique_id=1133606947 node_paths=PackedStringArray("buttonPrint")]
 script = ExtResource("1_f6xt6")

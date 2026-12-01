@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://dtxv4qdom04sj"]
+
+[ext_resource type="Script" uid="uid://b00yvgvscotxw" path="res://Scenes/reward.gd" id="1_rvjx5"]
+
+[node name="Reward" type="Node2D" unique_id=984564995]
+script = ExtResource("1_rvjx5")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2137776057]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.45490196, 0.34117648, 0.27058825, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=621617665]
+z_index = -1
+offset_left = 581.0
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.29954746, 0.29954746, 0.29954743, 1)
+
+[node name="Label" type="Label" parent="." unique_id=124869335]
+offset_left = 281.0
+offset_top = 26.0
+offset_right = 943.0
+offset_bottom = 131.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 76
+text = "MAKE A CHOICE"
+
+[node name="opt1" type="Button" parent="." unique_id=1312260402]
+offset_left = 660.0
+offset_top = 187.0
+offset_right = 1003.0
+offset_bottom = 530.0
+theme_override_font_sizes/font_size = 50
+text = "SKILL"
+
+[node name="opt2" type="Button" parent="." unique_id=1553018891]
+offset_left = 125.0
+offset_top = 186.0
+offset_right = 468.0
+offset_bottom = 529.0
+theme_override_font_sizes/font_size = 50
+text = "UPGRADE"

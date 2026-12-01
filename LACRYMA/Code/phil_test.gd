@@ -5,9 +5,9 @@ extends Sprite2D
 
 
 var speed = 10;
-var health = 200;
+var health = 500;
 var meter = 0;
-var attack = 500;
+var attack = 300;
 var battle;
 var nombre = "Phil"
 var stats = []

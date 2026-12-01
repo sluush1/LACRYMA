@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://mb7m1stsgda7"]
 
-[ext_resource type="Script" uid="uid://c74l3yydp32x5" path="res://Scenes/pholiota.gd" id="1_7h75y"]
+[ext_resource type="Script" uid="uid://c74l3yydp32x5" path="res://Code/pholiota.gd" id="1_7h75y"]
 [ext_resource type="Texture2D" uid="uid://cqhgknhalhbcj" path="res://Art/pholiota.png" id="2_7h75y"]
 [ext_resource type="Script" uid="uid://b3i2ojjajmand" path="res://Code/hp_label.gd" id="3_c7le7"]
 

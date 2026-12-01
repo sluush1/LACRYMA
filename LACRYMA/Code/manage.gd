@@ -3,6 +3,7 @@ extends Node
 var world: Node = null;
 var teer = 1
 signal end;
+signal ward;
 
 
 # Called when the node enters the scene tree for the first time.

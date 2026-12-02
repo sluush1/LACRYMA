@@ -23,8 +23,6 @@ func _process(_delta: float) -> void:
 	hp.text = str(health);
 	
 func turn():
-	battle.turnLabel.text = "Your turn"
-	battle.turnLabel.show()
 	meter = 0;
 	battle.ttext.text = ""
 	battle.togButtons(false)

@@ -5,6 +5,7 @@ var teer = 1
 signal end;
 signal ward;
 
+@export var reeward: PackedScene;
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -14,6 +15,17 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	pass
+	
+func sceneChange(url: PackedScene):
+	var tree = get_tree()
+	world = tree.current_scene
+	tree.root.remove_child(world)
+	var sceneInstance = url.instantiate()
+	#stuff here
+	tree.root.add_child(sceneInstance)
+	tree.current_scene = sceneInstance
+	if sceneInstance == reeward:
+		ward.emit()
 
 func fight(battle: PackedScene, amt: int):
 	var tree = get_tree();
@@ -35,3 +47,13 @@ func stopFighting():
 	world = null
 	teer += 1
 	end.emit()
+	
+func sceneBack():
+	if world == null:
+		return
+	var tree = get_tree()
+	tree.current_scene.queue_free()
+	tree.root.add_child(world)
+	tree.current_scene = world
+	world = null
+	teer += 1

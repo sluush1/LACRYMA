@@ -8,20 +8,20 @@
 script = ExtResource("1_myc63")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=723754771]
-position = Vector2(4.5780945, 6.421921)
+position = Vector2(2.5780945, -38.578075)
 scale = Vector2(3.0484388, 3.0484388)
 texture = ExtResource("2_b2kvh")
 
 [node name="HPLabel" type="Label" parent="." unique_id=1839698860]
-offset_left = -32.0
-offset_top = -97.0
-offset_right = 8.0
-offset_bottom = -74.0
+offset_left = -34.0
+offset_top = -142.0
+offset_right = 6.0
+offset_bottom = -119.0
 text = "200"
 script = ExtResource("3_t5y8l")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1278932444]
-position = Vector2(-290, -547)
+position = Vector2(-292, -592)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1738983544]
 polygon = PackedVector2Array(329, 591, 314, 551, 302, 544, 301, 535, 321, 510, 319, 498, 309, 493, 283, 484, 258, 484, 235, 500, 232, 519, 233, 540, 259, 545, 273, 544, 282, 556, 280, 594, 304, 566)

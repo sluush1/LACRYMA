@@ -11,6 +11,7 @@ var attack = 300;
 var battle;
 var nombre = "Phil"
 var stats = []
+var mana = 10
 
 var playerTurn;
 # Called when the node enters the scene tree for the first time.

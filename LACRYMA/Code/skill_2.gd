@@ -15,4 +15,4 @@ func _process(_delta: float) -> void:
 func _on_pressed() -> void:
 	battle.togButtons(true)
 	battle.ttext.text = "Select your attack target."
-	battle.hurt(battle.phil.attack * .3, 1, "burned") 
+	battle.hurt(battle.phil.attack * .75, 1, "burned") 

@@ -4,7 +4,7 @@
 
 [resource]
 script = ExtResource("1_g820i")
-type = 4
+type = 3
 title = "SIGMA"
 value = 9999.0
 odds = 7

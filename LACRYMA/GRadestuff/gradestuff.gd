@@ -1,7 +1,7 @@
 class_name GradeStuff
 extends Resource
 
-@export var name: String
+@export var title: String
 @export var pic: Texture2D
 @export var desc: String
 @export var damageTake: int = 1

@@ -5,7 +5,7 @@
 
 [resource]
 script = ExtResource("1_eyriv")
-name = "Bleeding Tooth"
+title = "Bleeding Tooth"
 pic = ExtResource("1_roshy")
-desc = "When you get hit, gain a stack of bleed. Enemy attacks deal X% more where X is your bleed."
+desc = "Enemy attacks inflict bleed. While bleeding, you take more damage."
 metadata/_custom_type_script = "uid://crh1sfkm4o10v"

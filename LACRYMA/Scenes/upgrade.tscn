@@ -1,3 +1,19 @@
 [gd_scene format=3 uid="uid://c7yf2ctddr64l"]
 
+[ext_resource type="Script" uid="uid://cevee1wa2mvw" path="res://Scenes/upgrade.gd" id="1_47it6"]
+[ext_resource type="Resource" uid="uid://drbq6lut8374x" path="res://GRadestuff/bleeding_tooth.tres" id="2_o0s84"]
+[ext_resource type="PackedScene" uid="uid://0muqpjhc5kb4" path="res://GRadestuff/card.tscn" id="3_d2ffm"]
+
 [node name="Upgrade" type="Node2D" unique_id=1493375634]
+script = ExtResource("1_47it6")
+upgrades = [ExtResource("2_o0s84")]
+card = ExtResource("3_d2ffm")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=2062272365]
+position = Vector2(227, 311)
+
+[node name="Marker2D2" type="Marker2D" parent="." unique_id=144677599]
+position = Vector2(587, 304)
+
+[node name="Marker2D3" type="Marker2D" parent="." unique_id=1410670242]
+position = Vector2(898, 300)

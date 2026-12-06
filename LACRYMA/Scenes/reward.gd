@@ -13,20 +13,18 @@ var opt2;
 var reward = ["skill","upgrade","stat"]
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	Manage.ward.connect(_on_start) # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	if Input.is_action_just_pressed("thing"):
-		_on_start()
-
-func _on_start():
 	reward.shuffle()
 	opt1 = reward[0]
 	opt2 = reward[1]
 	one.text = opt1
 	two.text = opt2
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(_delta: float) -> void:
+	pass
+
+
 
 
 

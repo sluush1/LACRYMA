@@ -8,11 +8,13 @@ func _ready() -> void:
 	upgrades.shuffle()# Replace with function body.
 	for i in 3:
 		var thing = upgrades.pop_front()
-		card.instantiate()
-		card.title.text = thing.title
-		card.image = thing.pic
-		card.desc = thing.desc
-		card.global_position = 4
+		var newCard = card.instantiate()
+		add_child(newCard)
+		newCard.title.text = thing.title
+		newCard.image.texture = thing.pic
+		newCard.desc.text = thing.desc
+		newCard.global_position = get_child(i).global_position - (newCard.size / 2.0)
+		
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

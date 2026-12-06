@@ -1,12 +1,15 @@
 [gd_scene format=3 uid="uid://c7yf2ctddr64l"]
 
 [ext_resource type="Script" uid="uid://cevee1wa2mvw" path="res://Scenes/upgrade.gd" id="1_47it6"]
-[ext_resource type="Resource" uid="uid://drbq6lut8374x" path="res://GRadestuff/bleeding_tooth.tres" id="2_o0s84"]
+[ext_resource type="Resource" uid="uid://drbq6lut8374x" path="res://GRadestuff/upgrades/bleeding_tooth.tres" id="2_o0s84"]
 [ext_resource type="PackedScene" uid="uid://0muqpjhc5kb4" path="res://GRadestuff/card.tscn" id="3_d2ffm"]
+[ext_resource type="Resource" uid="uid://xh26isk5lxb3" path="res://GRadestuff/upgrades/lattice_stinkhorn.tres" id="3_uudjn"]
+[ext_resource type="Resource" uid="uid://lrb6cks0fso6" path="res://GRadestuff/upgrades/veiled_lady.tres" id="4_nxtxw"]
+[ext_resource type="Resource" uid="uid://cvmuubj7ic8os" path="res://GRadestuff/upgrades/bioluminescent.tres" id="5_nxtxw"]
 
 [node name="Upgrade" type="Node2D" unique_id=1493375634]
 script = ExtResource("1_47it6")
-upgrades = [ExtResource("2_o0s84")]
+upgrades = Array[Resource]([ExtResource("2_o0s84"), ExtResource("3_uudjn"), ExtResource("4_nxtxw"), ExtResource("5_nxtxw")])
 card = ExtResource("3_d2ffm")
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=2062272365]

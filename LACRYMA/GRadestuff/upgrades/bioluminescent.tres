@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://cvmuubj7ic8os"]
+
+[ext_resource type="Texture2D" uid="uid://cprt080s78gxs" path="res://Art/biolum.png" id="1_axj26"]
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://GRadestuff/gradestuff.gd" id="1_jxsx7"]
+
+[resource]
+script = ExtResource("1_jxsx7")
+title = "Bioluminescent Fungus"
+pic = ExtResource("1_axj26")
+desc = "Enemies have a 20% chance to do 50% more damage"
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

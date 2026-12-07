@@ -41,7 +41,7 @@ func _on_area_2d_mouse_exited() -> void:
 
 func turn():
 	meter = 0;
-	hurt(self, battle.phil)
+	battle.eHurt(self, battle.phil)
 
 func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
@@ -65,18 +65,3 @@ func hyde():
 	ftween.tween_property(self, "modulate:a",0.0,1.0)
 	ftween.tween_property(self, "modulate:a", 1.0,1.0)
 	
-func hurt(attacker, target, stat = null):
-	target.health -= attacker.attack;
-	attacker.sprite.modulate = Color(1,0.8,0.8,1)
-	battle.say(attacker.nombre + " dealt " + str(attacker.attack) + " damage to " + target.nombre)
-	await battle.interact
-	if stat != null:
-		target.stats.append(stat)
-		battle.say(target.nombre + " is now " + stat)
-		await battle.interact
-	attacker.sprite.modulate = Color(1,1,1,1)
-	if target.health <= 0:
-		battle.say(target.nombre + " is dead")
-		target.dead()
-		await battle.interact
-	battle.endTurn(self);

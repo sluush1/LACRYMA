@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dqyw05ijpe4fw"]
 
-[ext_resource type="Script" uid="uid://mp704s4aqvek" path="res://code/manage.gd" id="1_6yl2a"]
+[ext_resource type="Script" uid="uid://mp704s4aqvek" path="res://Code/manage.gd" id="1_6yl2a"]
 [ext_resource type="PackedScene" uid="uid://dtxv4qdom04sj" path="res://Scenes/REWARD.tscn" id="2_uavi6"]
 
 [node name="manage" type="Node2D" unique_id=796367881]

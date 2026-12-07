@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://dn2klyoj156sx"]
+
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://GRadestuff/gradestuff.gd" id="1_2up0r"]
+[ext_resource type="Texture2D" uid="uid://df8p8ksf72n4u" path="res://Art/pinkgill.png" id="1_6gwga"]
+
+[resource]
+script = ExtResource("1_2up0r")
+title = "Blue Pinkgill"
+pic = ExtResource("1_6gwga")
+desc = "Health doesn’t reset after each battle"
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

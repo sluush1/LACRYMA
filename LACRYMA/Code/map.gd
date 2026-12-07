@@ -1,6 +1,6 @@
 extends Node2D
 var select = true
-var jekyll:= create_tween()
+var jekyll:	Tween
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	for i in get_children():

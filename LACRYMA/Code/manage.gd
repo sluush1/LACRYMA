@@ -1,11 +1,12 @@
 extends Node
 
-var world: Node = null;
-var teer = 1
+var world: Array[Node] = []
+var teer = 8
+var upgrades = ["Blue Pinkgill"]
+var hp = 600
 signal end;
-signal ward;
 
-@export var reeward: PackedScene;
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -16,44 +17,48 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	pass
 	
-func sceneChange(url: PackedScene):
-	var tree = get_tree()
-	world = tree.current_scene
-	tree.root.remove_child(world)
-	var sceneInstance = url.instantiate()
-	#stuff here
-	tree.root.add_child(sceneInstance)
-	tree.current_scene = sceneInstance
-	if sceneInstance == reeward:
-		ward.emit()
+func sceneChange(url: PackedScene, hide: bool = true):
+	var top: Node = world.back() if not world.is_empty() else get_tree().current_scene
+	if top:
+		if world.is_empty():
+			world.push_back(top)
+		top.process_mode = Node.PROCESS_MODE_DISABLED
+		if hide and top is CanvasItem:
+			top.hide()
+	var next: Node = url.instantiate()
+	get_tree().root.add_child(next)
+	world.push_back(next)
+	
 
 func fight(battle: PackedScene, amt: int):
-	var tree = get_tree();
-	world = tree.current_scene
-	tree.root.remove_child(world)
-	var battle_instance = battle.instantiate()
-	battle_instance.enemyAmount = amt
-	tree.root.add_child(battle_instance)
-	tree.current_scene = battle_instance
+	var top: Node = world.back() if not world.is_empty() else get_tree().current_scene
+	if top:
+		if world.is_empty():
+			world.push_back(top)
+		top.process_mode = Node.PROCESS_MODE_DISABLED
+		top.hide()
+	var next: Node = battle.instantiate()
+	next.enemyAmount = amt
+	get_tree().root.add_child(next)
+	next.phil.health = hp
+	end.emit()
+	world.push_back(next)
 
 func stopFighting():
-	if world == null:
+	if world == []:
 		return
-		
-	var tree = get_tree()
-	tree.current_scene.queue_free()
-	tree.root.add_child(world)
-	tree.current_scene = world
-	world = null
-	teer += 1
-	end.emit()
+	teer -= 1	
+	sceneBack()
 	
-func sceneBack():
-	if world == null:
-		return
-	var tree = get_tree()
-	tree.current_scene.queue_free()
-	tree.root.add_child(world)
-	tree.current_scene = world
-	world = null
-	teer += 1
+	
+	
+func sceneBack(amt = 1):
+	var valid:int = clampi(amt,1,world.size()-1)
+	for i in range(valid):
+		var top: Node = world.pop_back()
+		top.queue_free()
+	var resumed_scene: Node = world.back()
+	resumed_scene.process_mode = Node.PROCESS_MODE_INHERIT
+	if resumed_scene is CanvasItem:
+		resumed_scene.show()
+	end.emit()

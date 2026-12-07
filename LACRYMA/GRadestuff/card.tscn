@@ -54,3 +54,5 @@ mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 22
 text = "Enemy attacks inflict bleed. While bleeding, you take more damage."
 horizontal_alignment = 1
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

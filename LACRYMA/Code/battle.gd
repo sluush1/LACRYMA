@@ -29,6 +29,9 @@ var currentTurn;
 var level = 1;
 var q = 0
 var qi = 0
+var d = false
+var c = false
+var cc;
 
 var burned = Color(1.0, 0.647, 0.0, 1.0)
 var vitalized = Color(0,1,0,1)
@@ -54,6 +57,7 @@ func _ready() -> void:
 		if "battle" in child:
 			child.battle = self
 	EnemyList.append(phil);
+	await Manage.end
 	determineMeter()
 
 
@@ -91,6 +95,7 @@ func determineMeter() -> void:
 
 	
 func hurt(atk, amount: int, stat = null):
+	d = false
 	atk = roundi(atk)
 	setvar("selectable", true)
 	hyde()
@@ -103,8 +108,14 @@ func hurt(atk, amount: int, stat = null):
 	setvar("selectable", false)
 	syke()
 	for i in targets.size():
+		if Manage.upgrades.has("Amethyst Deceiver"):
+			if !randi_range(0,4):
+				d = true
+				atk /= 2
+				say("Kinoko was deceived")
+				await interact
 		targets[i].health -= atk
-		say("phil dealt " + str(atk) + " damage to " + targets[i].nombre)
+		say("kinoko dealt " + str(atk) + " damage to " + targets[i].nombre)
 		await interact
 		if targets[i].health <= 0:
 			say(targets[i].nombre + " is dead")
@@ -115,6 +126,9 @@ func hurt(atk, amount: int, stat = null):
 			say(targets[i].nombre + " is " + stat)
 			statcolor(stat, targets[i]);
 			await interact
+		if d:
+			atk *= 2
+			d = false
 	targets.clear()
 	endTurn(currentTurn)
 
@@ -132,8 +146,10 @@ func win():
 	ttext.text = "You Win!"
 	togButtons(true)
 	await interact
+	if Manage.upgrades.has("Blue Pinkgill"):
+		Manage.hp = phil.health
 	Manage.stopFighting()
-	
+
 func setvar(vb,value):
 	for i in tainer.get_children():
 		i.set(vb, value)
@@ -203,3 +219,33 @@ func dead(ent):
 			win();
 #func await and or var class in true false null self signal const self enum 
 #int String bool Node Node2D Node3D float PackedScene Array Button Label Color ColorRect Sprite2D Marker2D 
+
+func eHurt(attacker, target, stat = null):
+	d = false
+	if Manage.upgrades.has("Bioluminescent Fungus"):
+		if !randi_range(0,4):
+			d = true
+			attacker.attack *= 2
+			say("Bioluminescent Fungus")
+			await interact
+	cc = attacker.attack * (1 + (float(phil.stats.count("bleed"))/100.0))
+	target.health -= cc;
+	target.health = roundi(target.health)
+	attacker.sprite.modulate = Color(1,0.8,0.8,1)
+	say(attacker.nombre + " dealt " + str(int(cc)) + " damage to " + target.nombre)
+	await interact
+	if Manage.upgrades.has("Bleeding Tooth"):
+		phil.stats.append("bleed")
+	if d:
+		attacker.attack /= 2
+		d = false
+	if stat != null:
+		target.stats.append(stat)
+		say(target.nombre + " is now " + stat)
+		await interact
+	attacker.sprite.modulate = Color(1,1,1,1)
+	if target.health <= 0:
+		say(target.nombre + " is dead")
+		target.dead()
+		await interact
+	endTurn(attacker);

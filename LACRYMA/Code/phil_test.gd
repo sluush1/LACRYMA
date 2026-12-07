@@ -9,7 +9,7 @@ var health = 500;
 var meter = 0;
 var attack = 300;
 var battle;
-var nombre = "Phil"
+var nombre = "Kinoko"
 var stats = []
 var mana = 10
 

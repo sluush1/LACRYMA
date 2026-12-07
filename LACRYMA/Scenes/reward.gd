@@ -10,7 +10,7 @@ var opt2;
 @export var upgrade: PackedScene;
 @export var stat: PackedScene;
 
-var reward = ["skill","upgrade","stat"]
+var reward = ["stat","upgrade","skill"]
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	reward.shuffle()

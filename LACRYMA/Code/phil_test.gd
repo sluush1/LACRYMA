@@ -4,19 +4,22 @@ extends Sprite2D
 @onready var hp = $"../philHP"
 
 
-var speed = 10;
-var health = 500;
+var speed;
+var health;
 var meter = 0;
-var attack = 300;
+var attack;
 var battle;
 var nombre = "Kinoko"
 var stats = []
-var mana = 10
+var mana;
 
 var playerTurn;
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	speed = Manage.speed
+	attack = Manage.attack
+	health = Manage.health
+	mana = Manage.mana # Replace with function body.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -26,8 +29,13 @@ func _process(_delta: float) -> void:
 func turn():
 	meter = 0;
 	battle.ttext.text = ""
-	battle.togButtons(false)
 	
+	if Manage.upgrades.has("Veiled Lady"):
+		if !randi_range(0,9):
+			await battle.say("Kinoko's turn was skipped")
+			battle.determineMeter()
+			return
+	battle.togButtons(false)
 func dead():
 	battle.ttext.text = "You Lose!"
 	await battle.interact

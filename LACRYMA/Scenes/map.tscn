@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://dp56wcxq0oq5b"]
+[gd_scene format=3 uid="uid://8hat6oitrvvc"]
 
 [ext_resource type="Script" uid="uid://blg5nc463xp5g" path="res://Code/map.gd" id="1_p3ir5"]
 [ext_resource type="Script" uid="uid://bl0mfhkomc3gq" path="res://Code/start_icon.gd" id="2_p3ir5"]

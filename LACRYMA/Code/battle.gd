@@ -35,6 +35,7 @@ var cc;
 
 var burned = Color(1.0, 0.647, 0.0, 1.0)
 var vitalized = Color(0,1,0,1)
+var poison = Color("6f00d9")
 
 signal interact;
 signal selected;
@@ -126,6 +127,10 @@ func hurt(atk, amount: int, stat = null):
 			say(targets[i].nombre + " is " + stat)
 			statcolor(stat, targets[i]);
 			await interact
+			if Manage.upgrades.has("Lattice Stinkhorn"):
+				phil.stats.append("poison")
+				statcolor("poison",phil)
+				await say("Kinoko was poisoned")
 		if d:
 			atk *= 2
 			d = false
@@ -140,6 +145,7 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func say(words):
 	ttext.text = words;
+	await interact
 
 func win():
 	turnLabel.hide()
@@ -186,6 +192,16 @@ func statcolor(stat, target):
 
 func endTurn(ent):
 	var change = randi_range(20,100)
+	if ent.stats.has("poison"):
+		var h = int(ent.health * (float(ent.stats.count("poison"))/100.0))
+		ent.health -= h
+		await say(ent.nombre + " took " + str(h) + " damage from poison")
+		if ent.health <= 0:
+			say(ent.nombre + " is dead.")
+			dead(ent)
+			await interact
+			if tainer.get_child_count() > 0 and phil.health > 0:
+				determineMeter()
 	if ent.stats.has("burned"):
 		ent.health -= change;
 		say(ent.nombre + " took " + str(change) + " damage from burned")
@@ -226,7 +242,7 @@ func eHurt(attacker, target, stat = null):
 		if !randi_range(0,4):
 			d = true
 			attacker.attack *= 2
-			say("Bioluminescent Fungus")
+			say("The enemy dealt extra damage")
 			await interact
 	cc = attacker.attack * (1 + (float(phil.stats.count("bleed"))/100.0))
 	target.health -= cc;

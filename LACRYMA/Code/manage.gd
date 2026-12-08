@@ -2,8 +2,12 @@ extends Node
 
 var world: Array[Node] = []
 var teer = 8
-var upgrades = ["Blue Pinkgill"]
-var hp = 600
+var upgrades = ["Veiled Lady"]
+var maxhp = 600
+var hp = maxhp
+var speed = 10
+var attack = 300
+var mana = 10
 signal end;
 
 

@@ -1,3 +1,43 @@
 [gd_scene format=3 uid="uid://dx617wawc1l4w"]
 
+[ext_resource type="Script" uid="uid://dfhgcvvidb5lv" path="res://Code/stat.gd" id="1_2s042"]
+
 [node name="Stat" type="Node2D" unique_id=2025444542]
+script = ExtResource("1_2s042")
+
+[node name="Health" type="Button" parent="." unique_id=431263774]
+offset_left = 80.0
+offset_top = 80.0
+offset_right = 552.0
+offset_bottom = 300.0
+theme_override_font_sizes/font_size = 88
+text = "Health"
+
+[node name="Mana" type="Button" parent="." unique_id=123756639]
+offset_left = 600.0
+offset_top = 80.0
+offset_right = 1072.0
+offset_bottom = 300.0
+theme_override_font_sizes/font_size = 88
+text = "Mana"
+
+[node name="Attack" type="Button" parent="." unique_id=457500506]
+offset_left = 80.0
+offset_top = 348.0
+offset_right = 552.0
+offset_bottom = 568.0
+theme_override_font_sizes/font_size = 88
+text = "Attack"
+
+[node name="Speed" type="Button" parent="." unique_id=1871976818]
+offset_left = 600.0
+offset_top = 348.0
+offset_right = 1072.0
+offset_bottom = 568.0
+theme_override_font_sizes/font_size = 88
+text = "Speed"
+
+[connection signal="pressed" from="Health" to="." method="_on_health_pressed"]
+[connection signal="pressed" from="Mana" to="." method="_on_mana_pressed"]
+[connection signal="pressed" from="Attack" to="." method="_on_attack_pressed"]
+[connection signal="pressed" from="Speed" to="." method="_on_speed_pressed"]

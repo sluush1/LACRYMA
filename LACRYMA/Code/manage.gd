@@ -10,6 +10,11 @@ var attack = 300
 var mana = 10
 signal end;
 
+var speed = 10
+var health = 600
+var mana = 10
+var attack = 300
+
 
 
 # Called when the node enters the scene tree for the first time.

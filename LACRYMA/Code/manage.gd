@@ -1,19 +1,15 @@
 extends Node
 
 var world: Array[Node] = []
-var teer = 8
-var upgrades = ["Veiled Lady"]
+var teer = 9
+var upgrades = ["Brain Mushroom"]
 var maxhp = 600
-var hp = maxhp
+var health = maxhp
 var speed = 10
 var attack = 300
 var mana = 10
 signal end;
 
-var speed = 10
-var health = 600
-var mana = 10
-var attack = 300
 
 
 
@@ -49,7 +45,7 @@ func fight(battle: PackedScene, amt: int):
 	var next: Node = battle.instantiate()
 	next.enemyAmount = amt
 	get_tree().root.add_child(next)
-	next.phil.health = hp
+	next.phil.health = health
 	end.emit()
 	world.push_back(next)
 
@@ -71,3 +67,4 @@ func sceneBack(amt = 1):
 	if resumed_scene is CanvasItem:
 		resumed_scene.show()
 	end.emit()
+	

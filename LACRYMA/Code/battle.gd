@@ -76,7 +76,10 @@ func turn(ent) -> void:
 func _on_basic_button_pressed() -> void:
 	togButtons(true)
 	ttext.text = "Select your attack target."
+	if phil.mana < Manage.mana:
+		phil.mana += 1
 	hurt(phil.attack, 1)
+	
 	
 func determineMeter() -> void:
 	enemyTurn.clear()
@@ -144,8 +147,13 @@ func _unhandled_input(event: InputEvent) -> void:
 		interact.emit()
 
 func say(words):
-	ttext.text = words;
-	await interact
+	if attack.visible:
+		togButtons(true)
+		ttext.text = words;
+		await interact
+	else:
+		ttext.text = words;
+		await interact
 
 func win():
 	turnLabel.hide()
@@ -265,3 +273,22 @@ func eHurt(attacker, target, stat = null):
 		target.dead()
 		await interact
 	endTurn(attacker);
+	
+func tonPress(val) -> bool:
+	if phil.mana >= val:
+		phil.mana -= val
+		if Manage.upgrades.has("Brain Mushroom"):
+			phil.health -= 10 * val
+			togButtons(true)
+			await say("The brain mushroom hurt you")
+			togButtons(false)
+			if phil.health <= 0:
+				await phil.dead()
+				return false
+		return true
+	else:
+		togButtons(true)
+		await say("Not enough mana")
+		togButtons(false)
+		say("")
+		return false

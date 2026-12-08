@@ -25,6 +25,7 @@ z_index = -3
 position = Vector2(576, 324.00003)
 scale = Vector2(2.4, 2.4000003)
 texture = ExtResource("5_rssjf")
+metadata/_edit_lock_ = true
 
 [node name="Terminal" type="ColorRect" parent="." unique_id=425014922]
 offset_left = -5.0
@@ -154,6 +155,15 @@ position = Vector2(617, 211)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=61812199]
 autoplay = true
+
+[node name="mana" type="Label" parent="." unique_id=1165644207]
+offset_left = 169.0
+offset_top = 150.0
+offset_right = 209.0
+offset_bottom = 180.0
+theme_override_colors/font_color = Color(0.29656523, 0.7643425, 1, 1)
+theme_override_font_sizes/font_size = 21
+text = "10"
 
 [connection signal="pressed" from="basicButton" to="." method="_on_basic_button_pressed"]
 [connection signal="pressed" from="skill1" to="skill1" method="_on_pressed"]

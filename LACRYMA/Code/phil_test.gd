@@ -2,6 +2,7 @@ extends Sprite2D
 
 @onready var buton = $"../basicButton"
 @onready var hp = $"../philHP"
+@onready var mp = $"../mana"
 
 
 var speed;
@@ -25,6 +26,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	hp.text = str(health);
+	mp.text = str(mana)
 	
 func turn():
 	meter = 0;
@@ -37,6 +39,5 @@ func turn():
 			return
 	battle.togButtons(false)
 func dead():
-	battle.ttext.text = "You Lose!"
-	await battle.interact
-	Manage.stopFighting()
+	await battle.say("you lose")
+	get_tree().quit()

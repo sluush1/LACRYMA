@@ -1,6 +1,7 @@
 extends Button
 var battle;
 var button;
+var value = 2
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -15,6 +16,7 @@ func _process(_delta: float) -> void:
 
 
 func _on_pressed() -> void:
-	battle.togButtons(true)
-	battle.ttext.text = "Select your attack targets."
-	battle.hurt(battle.phil.attack * 10, battle.enemyAmount)
+	if await battle.tonPress(value):
+		battle.togButtons(true)
+		battle.ttext.text = "Select your attack targets."
+		battle.hurt(battle.phil.attack * .5, 3)

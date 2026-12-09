@@ -3,6 +3,7 @@ extends Button
 @onready var image = $"TextureRect"
 @onready var title = $"Label"
 @onready var desc = $"RichTextLabel"
+var skill = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -15,5 +16,9 @@ func _process(_delta: float) -> void:
 
 
 func _on_pressed() -> void:
-	Manage.upgrades.append(title.text)
-	Manage.sceneBack(2) # Replace with function body.
+	if !skill:
+		Manage.upgrades.append(title.text)
+		Manage.sceneBack(2) # Replace with function body.
+	else:
+		Manage.skills.appemd(title.text)
+		Manage.sceneBack(2)

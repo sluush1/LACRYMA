@@ -8,4 +8,5 @@ title = "Smite"
 desc = "deal 50% of your attack to 3 enemies"
 dmg = 0.5
 targets = 3
+value = 2
 metadata/_custom_type_script = "uid://d0vdpjlgokob5"

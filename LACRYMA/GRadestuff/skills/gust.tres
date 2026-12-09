@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SkillStuff" format=3 uid="uid://da8ljtiw5jxsd"]
+
+[ext_resource type="Script" uid="uid://d0vdpjlgokob5" path="res://GRadestuff/skillStuff.gd" id="1_bd0mg"]
+
+[resource]
+script = ExtResource("1_bd0mg")
+title = "Gust"
+desc = "30% damage to all enemies"
+value = 3
+metadata/_custom_type_script = "uid://d0vdpjlgokob5"

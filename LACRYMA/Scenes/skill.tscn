@@ -2,9 +2,18 @@
 
 [ext_resource type="Script" uid="uid://cqabdjrvxm7q4" path="res://Scenes/skill.gd" id="1_86x3w"]
 [ext_resource type="PackedScene" uid="uid://0muqpjhc5kb4" path="res://GRadestuff/card.tscn" id="1_uc8rf"]
+[ext_resource type="Resource" uid="uid://cqyx34qrke25k" path="res://GRadestuff/skills/fireStrike.tres" id="2_updd2"]
+[ext_resource type="Resource" uid="uid://da8ljtiw5jxsd" path="res://GRadestuff/skills/gust.tres" id="3_1rnnu"]
+[ext_resource type="Resource" uid="uid://chlmqg08nhchy" path="res://GRadestuff/skills/harvest.tres" id="4_itiaf"]
+[ext_resource type="Resource" uid="uid://ce03lw3ywf5jc" path="res://GRadestuff/skills/obliterate.tres" id="5_e30nf"]
+[ext_resource type="Resource" uid="uid://ddiigt2ntnxud" path="res://GRadestuff/skills/poison.tres" id="6_5uvlb"]
+[ext_resource type="Resource" uid="uid://cofgy10nkoep3" path="res://GRadestuff/skills/reap.tres" id="7_dgvcn"]
+[ext_resource type="Resource" uid="uid://d0bvjxe0a2xib" path="res://GRadestuff/skills/smite.tres" id="8_dbkat"]
+[ext_resource type="Resource" uid="uid://cvc3wnl476xm3" path="res://GRadestuff/skills/sow.tres" id="9_i75e5"]
 
 [node name="Skill" type="Node2D" unique_id=337451572]
 script = ExtResource("1_86x3w")
+options = Array[Resource]([ExtResource("2_updd2"), ExtResource("3_1rnnu"), ExtResource("4_itiaf"), ExtResource("5_e30nf"), ExtResource("6_5uvlb"), ExtResource("7_dgvcn"), ExtResource("8_dbkat"), ExtResource("9_i75e5")])
 
 [node name="Card" parent="." unique_id=2117512238 instance=ExtResource("1_uc8rf")]
 offset_left = 676.33

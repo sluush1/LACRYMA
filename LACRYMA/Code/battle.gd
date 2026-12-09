@@ -11,9 +11,11 @@ extends Node2D
 @export var shroom: PackedScene
 @export var pho: PackedScene
 
+@export var button: PackedScene
+
 
 @export var upgrades: Array[Upgrade] = []
-@export var buttonPrint: Button;
+
 var jekyll : Tween;
 var mx = 100;
 var select = false;
@@ -138,7 +140,6 @@ func hurt(atk, amount: int, stat = null):
 			atk *= 2
 			d = false
 	targets.clear()
-	endTurn(currentTurn)
 
 
 

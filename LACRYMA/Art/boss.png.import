@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c518tbqwhncie"
-path="res://.godot/imported/pixil-frame-0 (43).png-a357d0146748c6757d440a89abb7f117.ctex"
+path="res://.godot/imported/boss.png-76dc4c7c63bb580e7d27a7e8ab6a8b4b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/pixil-frame-0 (43).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (43).png-a357d0146748c6757d440a89abb7f117.ctex"]
+source_file="res://Art/boss.png"
+dest_files=["res://.godot/imported/boss.png-76dc4c7c63bb580e7d27a7e8ab6a8b4b.ctex"]
 
 [params]
 

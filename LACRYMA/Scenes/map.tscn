@@ -1,19 +1,12 @@
 [gd_scene format=3 uid="uid://8hat6oitrvvc"]
 
 [ext_resource type="Script" uid="uid://blg5nc463xp5g" path="res://Code/map.gd" id="1_p3ir5"]
-[ext_resource type="Script" uid="uid://bl0mfhkomc3gq" path="res://Code/start_icon.gd" id="2_p3ir5"]
+[ext_resource type="PackedScene" uid="uid://b4h6s5r2rgxri" path="res://Scenes/mapNode.tscn" id="2_p3ir5"]
 [ext_resource type="AudioStream" uid="uid://d371foojna2o0" path="res://Sound/Title Screen.wav" id="2_q0mm3"]
-[ext_resource type="Texture2D" uid="uid://c0kc5hyks51ku" path="res://Art/Icon.png" id="3_np2xp"]
-[ext_resource type="PackedScene" uid="uid://cn0bccgn81wnu" path="res://Scenes/battle.tscn" id="4_myvm1"]
-[ext_resource type="Script" uid="uid://bdhx1f7aa44w7" path="res://Code/2ndCon.gd" id="6_np2xp"]
-[ext_resource type="PackedScene" uid="uid://dtxv4qdom04sj" path="res://Scenes/REWARD.tscn" id="7_w7jjh"]
-[ext_resource type="Script" uid="uid://c1n7viyrak54l" path="res://Scenes/boss.gd" id="8_6q3n4"]
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_m61nk"]
-radius = 29.092611
 
 [node name="Map" type="Node2D" unique_id=2047836818]
 script = ExtResource("1_p3ir5")
+stage = ExtResource("2_p3ir5")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1502835012]
 stream = ExtResource("2_q0mm3")
@@ -25,47 +18,34 @@ offset_bottom = 648.0
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
 
-[node name="startIcon" type="Sprite2D" parent="." unique_id=1967913928]
-position = Vector2(585, 100)
-scale = Vector2(1.4784373, 1.4784373)
-texture = ExtResource("3_np2xp")
-script = ExtResource("2_p3ir5")
-battle = ExtResource("4_myvm1")
+[node name="Node2D" type="Node2D" parent="." unique_id=1697667034]
 
-[node name="Area2D" type="Area2D" parent="startIcon" unique_id=1286186745]
+[node name="Marker2D" type="Marker2D" parent="Node2D" unique_id=534834258]
+position = Vector2(547, 74)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="startIcon/Area2D" unique_id=1120861569]
-position = Vector2(-1.3527796, -5.4111185)
-shape = SubResource("CircleShape2D_m61nk")
+[node name="Marker2D2" type="Marker2D" parent="Node2D" unique_id=193139460]
+position = Vector2(346, 105)
 
-[node name="2ndCon" type="Sprite2D" parent="." unique_id=1939379294]
-position = Vector2(502, 218)
-scale = Vector2(1.4784373, 1.4784373)
-texture = ExtResource("3_np2xp")
-script = ExtResource("6_np2xp")
-battle = ExtResource("4_myvm1")
-reward = ExtResource("7_w7jjh")
+[node name="Marker2D3" type="Marker2D" parent="Node2D" unique_id=926917877]
+position = Vector2(181, 181)
 
-[node name="Area2D" type="Area2D" parent="2ndCon" unique_id=778554003]
+[node name="Marker2D4" type="Marker2D" parent="Node2D" unique_id=189791533]
+position = Vector2(321, 252)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="2ndCon/Area2D" unique_id=1232836006]
-position = Vector2(-2.0291748, -5.411125)
-shape = SubResource("CircleShape2D_m61nk")
+[node name="Marker2D5" type="Marker2D" parent="Node2D" unique_id=1812550314]
+position = Vector2(475, 270)
 
-[node name="Boss" type="Sprite2D" parent="." unique_id=1868180141]
-position = Vector2(650, 213.99998)
-scale = Vector2(1.4784373, 1.4784373)
-texture = ExtResource("3_np2xp")
-script = ExtResource("8_6q3n4")
-battle = ExtResource("4_myvm1")
-reward = ExtResource("7_w7jjh")
+[node name="Marker2D6" type="Marker2D" parent="Node2D" unique_id=1899761459]
+position = Vector2(650, 282)
 
-[node name="Area2D" type="Area2D" parent="Boss" unique_id=243160228]
+[node name="Marker2D7" type="Marker2D" parent="Node2D" unique_id=1240819666]
+position = Vector2(783, 355)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Area2D" unique_id=1043089121]
-position = Vector2(-2.0291748, -5.411125)
-shape = SubResource("CircleShape2D_m61nk")
+[node name="Marker2D8" type="Marker2D" parent="Node2D" unique_id=647981120]
+position = Vector2(852, 440)
 
-[connection signal="input_event" from="startIcon/Area2D" to="startIcon" method="_on_area_2d_input_event"]
-[connection signal="input_event" from="2ndCon/Area2D" to="2ndCon" method="_on_area_2d_input_event"]
-[connection signal="input_event" from="Boss/Area2D" to="Boss" method="_on_area_2d_input_event"]
+[node name="Marker2D9" type="Marker2D" parent="Node2D" unique_id=723645920]
+position = Vector2(790, 527)
+
+[node name="Marker2D10" type="Marker2D" parent="Node2D" unique_id=314180299]
+position = Vector2(647, 578)

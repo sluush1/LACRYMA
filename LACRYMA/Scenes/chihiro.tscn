@@ -4,33 +4,31 @@
 [ext_resource type="Texture2D" uid="uid://b847n5lgxjpn8" path="res://Art/chihiro.png" id="2_m47w6"]
 [ext_resource type="Script" uid="uid://b3i2ojjajmand" path="res://Code/hp_label.gd" id="3_m47w6"]
 
-[node name="Chihiro" type="Node2D" unique_id=416784084]
+[node name="Enemy" type="Node2D" unique_id=21027197]
 script = ExtResource("1_028ps")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1836132799]
-position = Vector2(-6.1035156e-05, -159)
-scale = Vector2(3.17, 3.17)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=723754771]
+position = Vector2(1, -178)
+scale = Vector2(3.543589, 3.5435898)
 texture = ExtResource("2_m47w6")
 
-[node name="Area2D" type="Area2D" parent="." unique_id=751912242]
-
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1694468989]
-position = Vector2(-828, -452)
-polygon = PackedVector2Array(798, 377, 831, 379, 853, 383, 872, 374, 871, 365, 892, 342, 896, 319, 890, 315, 890, 293, 924, 276, 923, 261, 910, 245, 862, 225, 876, 209, 885, 216, 885, 196, 880, 178, 862, 158, 845, 143, 802, 145, 790, 155, 783, 173, 781, 187, 788, 213, 797, 222, 796, 229, 786, 238, 764, 249, 747, 254, 739, 270, 743, 288, 750, 295, 760, 289, 767, 350, 768, 364, 782, 375)
-
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Area2D" unique_id=1554214148]
-position = Vector2(-829, -456)
-polygon = PackedVector2Array(798, 456, 750, 456, 750, 452, 752, 452, 753, 445, 757, 446, 757, 444, 764, 443, 766, 440, 780, 439, 786, 433, 798, 433, 799, 436, 801, 441, 800, 447, 797, 449)
-
-[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="Area2D" unique_id=907976710]
-position = Vector2(-829, -456)
-polygon = PackedVector2Array(845, 456, 868.0426, 456, 892, 456, 892, 450, 890, 449, 890, 445, 885, 442, 877, 443, 877, 440, 864, 440, 864, 437, 861, 437, 861, 434, 845, 432, 846, 436, 842, 435, 842, 445, 844, 449, 848, 449, 848, 451, 844, 451)
-
-[node name="HPLabel" type="Label" parent="." unique_id=1214772296]
-offset_left = -30.0
-offset_top = -358.0
-offset_right = 53.0
-offset_bottom = -316.0
-theme_override_font_sizes/font_size = 30
-text = "100"
+[node name="HPLabel" type="Label" parent="." unique_id=1839698860]
+offset_left = -51.0
+offset_top = -429.0
+offset_right = 35.0
+offset_bottom = -360.0
+theme_override_font_sizes/font_size = 50
+text = "200"
 script = ExtResource("3_m47w6")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1278932444]
+position = Vector2(-295, -598)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1738983544]
+position = Vector2(-48, -58)
+scale = Vector2(1.0664895, 1.0008836)
+polygon = PackedVector2Array(293.48627, 654.42175, 283.17206, 576.49066, 339.4314, 652.4235, 385.6097, 655.3476, 379.7506, 635.43854, 345.995, 629.44385, 319.74063, 575.4915, 364.7481, 566.49945, 397, 527, 407, 501, 403, 478, 421.24063, 439.53827, 401.31668, 414.63367, 362.8728, 403.64337, 385.6097, 378.59213, 371.54486, 338.62744, 335.91394, 309.65305, 292.78177, 320.64334, 266.5274, 354.6133, 287.15585, 407.56653, 240.97754, 428.62128, 226.91269, 450.60187, 237.22691, 471.5833, 252.2294, 474.5807, 258.793, 542.5206, 251, 578, 283.17206, 570.4959, 239.10223, 651.42444)
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

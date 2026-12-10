@@ -1,13 +1,13 @@
 extends Node
 
 var world: Array[Node] = []
-var teer = 0
+var teer = 9
 var upgrades = []
-var skills = ["Reap","Gust","Harvest"]
+var skills = ["Smite"]
 var maxhp = 600
 var health = maxhp
-var speed = 10
-var attack = 300
+var speed = 8
+var attack = 250
 var mana = 10
 signal end;
 
@@ -53,7 +53,8 @@ func fight(battle: PackedScene, amt: int):
 func stopFighting():
 	if world == []:
 		return
-	teer -= 1	
+	teer -= 1
+	maxhp -= 40
 	sceneBack()
 	
 	

@@ -16,11 +16,11 @@ func _on_health_pressed() -> void:
 	Manage.sceneBack(2)
 
 func _on_mana_pressed() -> void:
-	Manage.mana -= 1 # Replace with function body.
+	Manage.mana -= 2 # Replace with function body.
 	Manage.sceneBack(2)
 
 func _on_attack_pressed() -> void:
-	Manage.attack -= 15 # Replace with function body.
+	Manage.attack -= 50 # Replace with function body.
 	Manage.sceneBack(2)
 
 func _on_speed_pressed() -> void:

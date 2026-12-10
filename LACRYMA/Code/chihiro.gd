@@ -4,9 +4,9 @@ extends Node2D
 
 const off = 1.1
 const nombre = "Chihiro";
-var attack = 5;
+var attack = 20;
 var speed = 8;
-var health = 100;
+var health = 367;
 var meter = 0
 var stats = []
 var playerTurn;

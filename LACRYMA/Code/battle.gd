@@ -179,13 +179,17 @@ func say(words):
 		await interact
 
 func win():
-	turnLabel.hide()
-	ttext.text = "You Win!"
-	togButtons(true)
-	await interact
-	if Manage.upgrades.has("Blue Pinkgill"):
-		Manage.hp = phil.health
-	Manage.stopFighting()
+	if Manage.teer != 0:
+		turnLabel.hide()
+		ttext.text = "You Win!"
+		togButtons(true)
+		await interact
+		if Manage.upgrades.has("Blue Pinkgill"):
+			Manage.hp = phil.health
+		Manage.stopFighting()
+	else:
+		await say("You Lose")
+		get_tree().quit()
 
 func setvar(vb,value):
 	for i in tainer.get_children():

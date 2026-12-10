@@ -1,12 +1,16 @@
 extends Node2D
 var select = true
 var jekyll:	Tween
+@export var stage: PackedScene;
+@onready var tainer = $"Node2D"
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	for i in get_children():
-		if "map" in i:
-			i.map = self 
-
+	for i in 10:
+		var newCon = stage.instantiate()
+		add_child(newCon)
+		newCon.tier = 9-i
+		newCon.position = tainer.get_child(i).position
+	Manage.end.emit()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:

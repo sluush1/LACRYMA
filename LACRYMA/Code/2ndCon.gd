@@ -1,7 +1,7 @@
 extends Sprite2D
 var twen: Tween
 var map
-var tier = 8
+var tier = 9;
 
 @export var battle: PackedScene
 @export var reward: PackedScene
@@ -9,14 +9,14 @@ var tier = 8
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	Manage.end.connect(_on_manage_end)
-	if tier == Manage.teer:
-		hyde() # Replace with function body.
+	
+	Manage.end.connect(_on_manage_end) # Replace with function body.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	pass
+	if tier == 0:
+		texture = load("res://Art/boss.png")
 	
 func hyde():
 	if twen:
@@ -36,8 +36,9 @@ func jekyll():
 func _on_area_2d_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> void:
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		if Manage.teer == tier:
-			Manage.sceneChange(reward)
-			await Manage.end
+			if tier != 9:
+				Manage.sceneChange(reward)
+				await Manage.end
 			Manage.fight(battle,tier)
 		
 func _on_manage_end():

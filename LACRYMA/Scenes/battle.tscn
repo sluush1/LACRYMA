@@ -6,12 +6,10 @@
 [ext_resource type="Texture2D" uid="uid://d4f7k3qdiodcj" path="res://Art/Kinoko.png" id="3_f6xt6"]
 [ext_resource type="Script" uid="uid://c7vcwdta0h0in" path="res://Code/phil_test.gd" id="4_qeyqd"]
 [ext_resource type="PackedScene" uid="uid://mb7m1stsgda7" path="res://Scenes/pholiota.tscn" id="4_upb72"]
+[ext_resource type="PackedScene" uid="uid://cc53jxy61agdf" path="res://Scenes/chihiro.tscn" id="5_heh15"]
 [ext_resource type="Script" uid="uid://jbk71wh1bi5h" path="res://Code/basic_button.gd" id="5_lrv64"]
 [ext_resource type="Texture2D" uid="uid://j84058wg8vpd" path="res://Art/battleground.png" id="5_rssjf"]
-[ext_resource type="Script" uid="uid://27dn4ppb3c57" path="res://Code/skill_2.gd" id="6_lrv64"]
 [ext_resource type="Script" uid="uid://ckbh21qyitrv5" path="res://Code/turn_label.gd" id="6_upb72"]
-[ext_resource type="Script" uid="uid://cbbxrycbls38w" path="res://Code/skill_1.gd" id="6_ww2ai"]
-[ext_resource type="Script" uid="uid://bjonoq7wfd4bu" path="res://Code/skill_3.gd" id="8_qeyqd"]
 [ext_resource type="PackedScene" uid="uid://bd677q0c45e3v" path="res://GRadestuff/skills/skillthing.tscn" id="13_heh15"]
 [ext_resource type="AudioStream" uid="uid://dmnvkcoj4wjnd" path="res://Sound/Battle.wav" id="14_xkp4y"]
 
@@ -20,6 +18,7 @@ script = ExtResource("1_f6xt6")
 mush = ExtResource("2_k7mbx")
 shroom = ExtResource("2_ww2ai")
 pho = ExtResource("4_upb72")
+boss = ExtResource("5_heh15")
 button = ExtResource("13_heh15")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=2074085708]
@@ -68,51 +67,9 @@ theme_override_colors/font_color = Color(0.43529412, 0, 0.8509804, 1)
 theme_override_colors/font_focus_color = Color(1, 0, 1, 1)
 theme_override_colors/font_pressed_color = Color(0.27001056, 0.00091356976, 0.54536647, 1)
 theme_override_colors/font_hover_color = Color(1, 0, 1, 1)
-theme_override_font_sizes/font_size = 42
-text = "ATTACK"
+theme_override_font_sizes/font_size = 33
+text = "Attack"
 script = ExtResource("5_lrv64")
-
-[node name="skill1" type="Button" parent="." unique_id=1489483786]
-offset_left = 226.0
-offset_top = 540.0
-offset_right = 425.0
-offset_bottom = 606.0
-focus_mode = 0
-theme_override_colors/font_color = Color(0.43529412, 0, 0.8509804, 1)
-theme_override_colors/font_focus_color = Color(1, 0, 1, 1)
-theme_override_colors/font_pressed_color = Color(0.27001056, 0.00091356976, 0.54536647, 1)
-theme_override_colors/font_hover_color = Color(1, 0, 1, 1)
-theme_override_font_sizes/font_size = 42
-text = "SKILL1"
-script = ExtResource("6_ww2ai")
-
-[node name="skill2" type="Button" parent="." unique_id=772744269]
-offset_left = 437.0
-offset_top = 542.0
-offset_right = 636.0
-offset_bottom = 608.0
-focus_mode = 0
-theme_override_colors/font_color = Color(0.43529412, 0, 0.8509804, 1)
-theme_override_colors/font_focus_color = Color(1, 0, 1, 1)
-theme_override_colors/font_pressed_color = Color(0.27001056, 0.00091356976, 0.54536647, 1)
-theme_override_colors/font_hover_color = Color(1, 0, 1, 1)
-theme_override_font_sizes/font_size = 42
-text = "SKILL2"
-script = ExtResource("6_lrv64")
-
-[node name="skill3" type="Button" parent="." unique_id=659440734]
-offset_left = 647.0
-offset_top = 541.0
-offset_right = 846.0
-offset_bottom = 607.0
-focus_mode = 0
-theme_override_colors/font_color = Color(0.43529412, 0, 0.8509804, 1)
-theme_override_colors/font_focus_color = Color(1, 0, 1, 1)
-theme_override_colors/font_pressed_color = Color(0.27001056, 0.00091356976, 0.54536647, 1)
-theme_override_colors/font_hover_color = Color(1, 0, 1, 1)
-theme_override_font_sizes/font_size = 42
-text = "SKILL3"
-script = ExtResource("8_qeyqd")
 
 [node name="turnLabel" type="Label" parent="." unique_id=1678337932]
 offset_left = 286.0
@@ -168,7 +125,18 @@ theme_override_colors/font_color = Color(0.29656523, 0.7643425, 1, 1)
 theme_override_font_sizes/font_size = 21
 text = "10"
 
+[node name="storageButton" type="Node2D" parent="." unique_id=1664127588]
+
+[node name="Marker2D" type="Marker2D" parent="storageButton" unique_id=168694035]
+position = Vector2(226, 540)
+
+[node name="Marker2D2" type="Marker2D" parent="storageButton" unique_id=1838230744]
+position = Vector2(437, 542)
+
+[node name="Marker2D3" type="Marker2D" parent="storageButton" unique_id=1451209928]
+position = Vector2(647, 541)
+
+[node name="Marker2D4" type="Marker2D" parent="storageButton" unique_id=1659773751]
+position = Vector2(859, 542)
+
 [connection signal="pressed" from="basicButton" to="." method="_on_basic_button_pressed"]
-[connection signal="pressed" from="skill1" to="skill1" method="_on_pressed"]
-[connection signal="pressed" from="skill2" to="skill2" method="_on_pressed"]
-[connection signal="pressed" from="skill3" to="skill3" method="_on_pressed"]

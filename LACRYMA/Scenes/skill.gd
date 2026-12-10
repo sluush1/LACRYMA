@@ -9,9 +9,11 @@ func _ready() -> void:
 	one.image.texture = null
 	one.title.text = options[0].title
 	one.desc.text = options[0].desc
+	one.skill = true
 	two.image.texture = null
 	two.title.text = options[1].title
 	two.desc.text = options[1].desc
+	two.skill = true
 	
 	pass # Replace with function body.
 

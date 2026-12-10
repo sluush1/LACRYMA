@@ -4,12 +4,14 @@ extends Node2D
 @onready var attack = $"basicButton"
 @onready var tainer = $"enemyContainer"
 @onready var turnLabel = $"turnLabel"
-@onready var skill1 = $"skill1"
 @onready var spawnPoints: Node = $enemySpawn
+@onready var storage = $"storageButton"
 
 @export var mush: PackedScene
 @export var shroom: PackedScene
 @export var pho: PackedScene
+@export var boss: PackedScene
+
 
 @export var button: PackedScene
 
@@ -47,15 +49,34 @@ func _ready() -> void:
 	togButtons(true)
 	var list = [shroom,mush,pho,shroom,mush,pho,shroom,mush,pho]
 	ttext.text = "";
-	while q < enemyAmount:
-		var new_enemy = list[randi_range(0,list.size()-q-1)].instantiate()
-		if q + new_enemy.level <= enemyAmount:
-			EnemyList.append(new_enemy)
-			tainer.add_child(new_enemy)
-			new_enemy.battle = self;
-			new_enemy.position = spawnPoints.get_child(qi).position
-			q += new_enemy.level
-			qi += 1
+	if Manage.teer != 0:
+		while q < enemyAmount:
+			var new_enemy = list[randi_range(0,list.size()-q-1)].instantiate()
+			if q + new_enemy.level <= enemyAmount:
+				EnemyList.append(new_enemy)
+				tainer.add_child(new_enemy)
+				new_enemy.battle = self;
+				new_enemy.position = spawnPoints.get_child(qi).position
+				q += new_enemy.level
+				qi += 1
+	else:
+		var chihiro = boss.instantiate()
+		tainer.add_child(chihiro)
+		EnemyList.append(chihiro)
+		chihiro.position = spawnPoints.get_child(2).position
+		chihiro.battle = self
+	for i in clampi(Manage.skills.size(),0,4):
+		var newSkill = button.instantiate()
+		var sk = load("res://GRadestuff/skills/" + Manage.skills[i].to_lower().replace(" ","_")+".tres")
+		add_child(newSkill)
+		newSkill.title = sk.title
+		newSkill.text = sk.title
+		newSkill.value = sk.value
+		newSkill.dmg = sk.dmg
+		newSkill.targets = sk.targets
+		newSkill.stat = sk.stat
+		newSkill.position = storage.get_child(i).position
+		newSkill.hide()
 	for child in get_children():
 		if "battle" in child:
 			child.battle = self
@@ -80,7 +101,8 @@ func _on_basic_button_pressed() -> void:
 	ttext.text = "Select your attack target."
 	if phil.mana < Manage.mana:
 		phil.mana += 1
-	hurt(phil.attack, 1)
+	await hurt(phil.attack, 1)
+	endTurn(phil)
 	
 	
 func determineMeter() -> void:
@@ -127,7 +149,7 @@ func hurt(atk, amount: int, stat = null):
 			say(targets[i].nombre + " is dead")
 			dead(targets[i])
 			await interact
-		elif stat != null:
+		elif stat != null and stat != "":
 			targets[i].stats.append(stat)
 			say(targets[i].nombre + " is " + stat)
 			statcolor(stat, targets[i]);
@@ -291,5 +313,5 @@ func tonPress(val) -> bool:
 		togButtons(true)
 		await say("Not enough mana")
 		togButtons(false)
-		say("")
+		ttext.text = ""
 		return false

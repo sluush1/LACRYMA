@@ -20,5 +20,5 @@ func _on_pressed() -> void:
 		Manage.upgrades.append(title.text)
 		Manage.sceneBack(2) # Replace with function body.
 	else:
-		Manage.skills.appemd(title.text)
+		Manage.skills.append(title.text)
 		Manage.sceneBack(2)

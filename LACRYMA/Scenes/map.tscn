@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://cn0bccgn81wnu" path="res://Scenes/battle.tscn" id="4_myvm1"]
 [ext_resource type="Script" uid="uid://bdhx1f7aa44w7" path="res://Code/2ndCon.gd" id="6_np2xp"]
 [ext_resource type="PackedScene" uid="uid://dtxv4qdom04sj" path="res://Scenes/REWARD.tscn" id="7_w7jjh"]
+[ext_resource type="Script" uid="uid://c1n7viyrak54l" path="res://Scenes/boss.gd" id="8_6q3n4"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_m61nk"]
 radius = 29.092611
@@ -51,20 +52,20 @@ reward = ExtResource("7_w7jjh")
 position = Vector2(-2.0291748, -5.411125)
 shape = SubResource("CircleShape2D_m61nk")
 
-[node name="2ndCon2" type="Sprite2D" parent="." unique_id=1868180141]
+[node name="Boss" type="Sprite2D" parent="." unique_id=1868180141]
 position = Vector2(650, 213.99998)
 scale = Vector2(1.4784373, 1.4784373)
 texture = ExtResource("3_np2xp")
-script = ExtResource("6_np2xp")
+script = ExtResource("8_6q3n4")
 battle = ExtResource("4_myvm1")
 reward = ExtResource("7_w7jjh")
 
-[node name="Area2D" type="Area2D" parent="2ndCon2" unique_id=243160228]
+[node name="Area2D" type="Area2D" parent="Boss" unique_id=243160228]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="2ndCon2/Area2D" unique_id=1043089121]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boss/Area2D" unique_id=1043089121]
 position = Vector2(-2.0291748, -5.411125)
 shape = SubResource("CircleShape2D_m61nk")
 
 [connection signal="input_event" from="startIcon/Area2D" to="startIcon" method="_on_area_2d_input_event"]
 [connection signal="input_event" from="2ndCon/Area2D" to="2ndCon" method="_on_area_2d_input_event"]
-[connection signal="input_event" from="2ndCon2/Area2D" to="2ndCon2" method="_on_area_2d_input_event"]
+[connection signal="input_event" from="Boss/Area2D" to="Boss" method="_on_area_2d_input_event"]

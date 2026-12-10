@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cqabdjrvxm7q4" path="res://Scenes/skill.gd" id="1_86x3w"]
 [ext_resource type="PackedScene" uid="uid://0muqpjhc5kb4" path="res://GRadestuff/card.tscn" id="1_uc8rf"]
-[ext_resource type="Resource" uid="uid://cqyx34qrke25k" path="res://GRadestuff/skills/fireStrike.tres" id="2_updd2"]
+[ext_resource type="Resource" uid="uid://cqyx34qrke25k" path="res://GRadestuff/skills/fire_strike.tres" id="2_updd2"]
 [ext_resource type="Resource" uid="uid://da8ljtiw5jxsd" path="res://GRadestuff/skills/gust.tres" id="3_1rnnu"]
 [ext_resource type="Resource" uid="uid://chlmqg08nhchy" path="res://GRadestuff/skills/harvest.tres" id="4_itiaf"]
 [ext_resource type="Resource" uid="uid://ce03lw3ywf5jc" path="res://GRadestuff/skills/obliterate.tres" id="5_e30nf"]

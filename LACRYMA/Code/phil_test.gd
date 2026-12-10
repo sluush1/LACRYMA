@@ -39,5 +39,9 @@ func turn():
 			return
 	battle.togButtons(false)
 func dead():
-	await battle.say("you lose")
-	get_tree().quit()
+	if Manage.teer != 0:	
+		await battle.say("you lose")
+		get_tree().quit()
+	else:
+		await battle.say("You Win!")
+		get_tree().quit()

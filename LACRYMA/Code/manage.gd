@@ -1,9 +1,9 @@
 extends Node
 
 var world: Array[Node] = []
-var teer = 8
+var teer = 0
 var upgrades = []
-var skills = []
+var skills = ["Reap","Gust","Harvest"]
 var maxhp = 600
 var health = maxhp
 var speed = 10

@@ -1,5 +1,6 @@
 extends Node
 @export var upgradelist: Array[Resource] = []
+@export var skilllist: Array[Resource] = []
 
 var world: Array[Node] = []
 var teer = 9

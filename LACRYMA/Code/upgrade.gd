@@ -1,6 +1,6 @@
 extends Node2D
 
-@export var upgrades: Array[Resource] = []
+var upgrades = Manage.upgradelist
 @export var card: PackedScene;
 
 # Called when the node enters the scene tree for the first time.
@@ -13,6 +13,7 @@ func _ready() -> void:
 		newCard.title.text = thing.title
 		newCard.image.texture = thing.pic
 		newCard.desc.text = thing.desc
+		newCard.myself = thing
 		newCard.global_position = get_child(i).global_position - (newCard.size / 2.0)
 		
 

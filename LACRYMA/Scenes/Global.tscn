@@ -1,6 +1,19 @@
 [gd_scene format=3 uid="uid://dqyw05ijpe4fw"]
 
 [ext_resource type="Script" uid="uid://mp704s4aqvek" path="res://Code/manage.gd" id="1_6yl2a"]
+[ext_resource type="Resource" uid="uid://drbq6lut8374x" path="res://Resources/Rewards/upgrades/bleeding_tooth.tres" id="2_dn05p"]
+[ext_resource type="Resource" uid="uid://xh26isk5lxb3" path="res://Resources/Rewards/upgrades/lattice_stinkhorn.tres" id="3_auw0u"]
+[ext_resource type="Resource" uid="uid://lrb6cks0fso6" path="res://Resources/Rewards/upgrades/veiled_lady.tres" id="4_56rvp"]
+[ext_resource type="Resource" uid="uid://cvmuubj7ic8os" path="res://Resources/Rewards/upgrades/bioluminescent.tres" id="5_2gjwo"]
+[ext_resource type="Resource" uid="uid://jwjaiqh8562p" path="res://Resources/Rewards/upgrades/amythest.tres" id="6_yl847"]
+[ext_resource type="Resource" uid="uid://dn2klyoj156sx" path="res://Resources/Rewards/upgrades/blue_pinkgill.tres" id="7_aqyct"]
+[ext_resource type="Resource" uid="uid://c1b3cqto1llgq" path="res://Resources/Rewards/upgrades/brain.tres" id="8_upcey"]
+[ext_resource type="Resource" uid="uid://jtwnffrk06s4" path="res://Resources/Rewards/upgrades/devil's_fingers.tres" id="9_5va02"]
+[ext_resource type="Resource" uid="uid://d17alxgn7p7c6" path="res://Resources/Rewards/upgrades/pouch.tres" id="10_40744"]
+[ext_resource type="Resource" uid="uid://bot18vcntcm82" path="res://Resources/Rewards/upgrades/cordy.tres" id="11_3rnu4"]
+[ext_resource type="Resource" uid="uid://brklef8vy4puv" path="res://Resources/Rewards/upgrades/cigar.tres" id="12_d6oel"]
+[ext_resource type="Resource" uid="uid://b5b2hja0xe2ic" path="res://Resources/Rewards/upgrades/scpouch.tres" id="13_gpcsf"]
 
 [node name="manage" type="Node2D" unique_id=796367881]
 script = ExtResource("1_6yl2a")
+upgradelist = Array[Resource]([ExtResource("2_dn05p"), ExtResource("3_auw0u"), ExtResource("4_56rvp"), ExtResource("5_2gjwo"), ExtResource("6_yl847"), ExtResource("7_aqyct"), ExtResource("8_upcey"), ExtResource("9_5va02"), ExtResource("10_40744"), ExtResource("11_3rnu4"), ExtResource("12_d6oel"), ExtResource("13_gpcsf")])

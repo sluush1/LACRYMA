@@ -8,7 +8,8 @@ const off = 1.1
 const nombre = "Pholiota";
 var attack = randi_range(10,30);
 var speed = randi_range(3,25)
-var health = 600;
+var maxhp = 600
+var health = maxhp;
 var meter = 0
 var stats = []
 var poison;

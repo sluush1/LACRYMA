@@ -254,6 +254,7 @@ func statcolor(stat, target):
 func endTurn(ent):
 	var burnValue = randi_range(20,100)
 	var vitValue = randi_range(20, 100)
+	vitValue = ent.maxhp - ent.health if ent.health + vitValue > ent.maxhp else vitValue
 	if ent.stats.has("poison"):
 		var h = int(Manage.maxhp * (float(ent.stats.count("poison"))/50.0))
 		ent.health -= h
@@ -276,7 +277,7 @@ func endTurn(ent):
 				determineMeter()
 	if is_instance_valid(ent):
 		if ent.stats.has("vitalized"):
-			ent.health += vitValue
+			ent.health += vitValue 
 			say(ent.nombre + " healed " + str(vitValue) + " from vitalized")
 			await interact
 		if tainer.get_child_count() > 0 and phil.health > 0:

@@ -8,7 +8,8 @@ const off = 1.1
 var nombre = "Shroom";
 var attack = randi_range(3,10);
 var speed = randi_range(5,9)
-var health = 200;
+var maxhp = 200
+var health = maxhp;
 var meter = 0
 var stats = []
 var poison;

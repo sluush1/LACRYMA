@@ -8,7 +8,8 @@ const off = 1.1
 const nombre = "Mush";
 var attack = randi_range(6,20);
 var speed = randi_range(3,18)
-var health = 400;
+var maxhp = 400
+var health = maxhp;
 var meter = 0
 var stats = []
 var poison;

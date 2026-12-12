@@ -8,7 +8,8 @@ const off = 1.1
 const nombre = "Chihiro";
 var attack = 20;
 var speed = 8;
-var health = 367;
+var maxhp = 367
+var health = maxhp;
 var meter = 0
 var stats = []
 var poison;

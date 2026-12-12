@@ -17,6 +17,7 @@ var stats = []
 var mana;
 var bleed;
 var poison;
+var maxhp = Manage.maxhp
 
 var playerTurn;
 # Called when the node enters the scene tree for the first time.

@@ -46,7 +46,6 @@ func fight(battle: PackedScene, amt: int):
 	var next: Node = battle.instantiate()
 	next.enemyAmount = amt
 	get_tree().root.add_child(next)
-	next.phil.health = health
 	end.emit()
 	world.push_back(next)
 

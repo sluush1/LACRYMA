@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jujvmo3wenis"
-path="res://.godot/imported/deceiver.png-21d6bcbcee4dd4977b186267e5ca9993.ctex"
+uid="uid://p4twfuolymd"
+path="res://.godot/imported/pixil-frame-0 (37).png-179b75bf9479cbc7be29b6f7e13cf9ff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/deceiver.png"
-dest_files=["res://.godot/imported/deceiver.png-21d6bcbcee4dd4977b186267e5ca9993.ctex"]
+source_file="res://Art/Upgrades/pixil-frame-0 (37).png"
+dest_files=["res://.godot/imported/pixil-frame-0 (37).png-179b75bf9479cbc7be29b6f7e13cf9ff.ctex"]
 
 [params]
 

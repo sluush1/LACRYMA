@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://j84058wg8vpd"
-path="res://.godot/imported/battleground.png-ebbf39375845075e6c80f8f0684ea3c6.ctex"
+uid="uid://cij80g85tucb"
+path="res://.godot/imported/brainshroom.png-3df1afa34f3df5189a6304e6c0fb1881.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/battleground.png"
-dest_files=["res://.godot/imported/battleground.png-ebbf39375845075e6c80f8f0684ea3c6.ctex"]
+source_file="res://Art/Upgrades/brainshroom.png"
+dest_files=["res://.godot/imported/brainshroom.png-3df1afa34f3df5189a6304e6c0fb1881.ctex"]
 
 [params]
 

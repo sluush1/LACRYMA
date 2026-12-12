@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cij80g85tucb"
-path="res://.godot/imported/brainshroom.png-cc23fe8d8af4a79ac261b47178d4015e.ctex"
+uid="uid://1i3j2fuqyfah"
+path="res://.godot/imported/pixil-frame-0 (36).png-47e7b1d8f525330f90cd9b26ea63dc02.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/brainshroom.png"
-dest_files=["res://.godot/imported/brainshroom.png-cc23fe8d8af4a79ac261b47178d4015e.ctex"]
+source_file="res://Art/Upgrades/pixil-frame-0 (36).png"
+dest_files=["res://.godot/imported/pixil-frame-0 (36).png-47e7b1d8f525330f90cd9b26ea63dc02.ctex"]
 
 [params]
 

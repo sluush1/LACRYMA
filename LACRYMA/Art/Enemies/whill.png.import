@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsjf4q1djeypn"
-path="res://.godot/imported/bleedingtooth.png-cb15dc1a92eaa11dd533c4883da42d45.ctex"
+uid="uid://bn4d8yv1te3b8"
+path="res://.godot/imported/whill.png-128d9a0792706bea943776244a78ece8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/bleedingtooth.png"
-dest_files=["res://.godot/imported/bleedingtooth.png-cb15dc1a92eaa11dd533c4883da42d45.ctex"]
+source_file="res://Art/Enemies/whill.png"
+dest_files=["res://.godot/imported/whill.png-128d9a0792706bea943776244a78ece8.ctex"]
 
 [params]
 

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://cvmuubj7ic8os"]
 
-[ext_resource type="Texture2D" uid="uid://cprt080s78gxs" path="res://Art/biolum.png" id="1_axj26"]
+[ext_resource type="Texture2D" uid="uid://cprt080s78gxs" path="res://Art/Upgrades/biolum.png" id="1_axj26"]
 [ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://Code/gradestuff.gd" id="1_jxsx7"]
 
 [resource]

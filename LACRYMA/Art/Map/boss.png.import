@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0ekxu5xqyi4b"
-path="res://.godot/imported/shroom.png-356f2dfaf9e58603b528825a78644d41.ctex"
+uid="uid://c518tbqwhncie"
+path="res://.godot/imported/boss.png-4a6ad3b37b771369cd9709fc0778619b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/shroom.png"
-dest_files=["res://.godot/imported/shroom.png-356f2dfaf9e58603b528825a78644d41.ctex"]
+source_file="res://Art/Map/boss.png"
+dest_files=["res://.godot/imported/boss.png-4a6ad3b37b771369cd9709fc0778619b.ctex"]
 
 [params]
 

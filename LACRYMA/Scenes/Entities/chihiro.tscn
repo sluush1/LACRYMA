@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cc53jxy61agdf"]
 
 [ext_resource type="Script" uid="uid://ib106hhmi5iu" path="res://Code/chihiro.gd" id="1_028ps"]
-[ext_resource type="Texture2D" uid="uid://b847n5lgxjpn8" path="res://Art/chihiro.png" id="2_m47w6"]
+[ext_resource type="Texture2D" uid="uid://b847n5lgxjpn8" path="res://Art/Enemies/chihiro.png" id="2_m47w6"]
 [ext_resource type="Script" uid="uid://b3i2ojjajmand" path="res://Code/hp_label.gd" id="3_m47w6"]
 
 [node name="Enemy" type="Node2D" unique_id=21027197]

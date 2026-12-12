@@ -16,7 +16,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	if tier == 0:
-		texture = load("res://Art/boss.png")
+		texture = load("res://Art/Map//boss.png")
 	
 func hyde():
 	if twen:

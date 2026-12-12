@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://doyyrv8l0vwj4"
-path="res://.godot/imported/stinkhorn.png-3a23b8139abcc4006f2829ccb1e459d0.ctex"
+uid="uid://bsjf4q1djeypn"
+path="res://.godot/imported/bleedingtooth.png-2949abfb78ef33eb329a103ab17e6c12.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/stinkhorn.png"
-dest_files=["res://.godot/imported/stinkhorn.png-3a23b8139abcc4006f2829ccb1e459d0.ctex"]
+source_file="res://Art/Upgrades/bleedingtooth.png"
+dest_files=["res://.godot/imported/bleedingtooth.png-2949abfb78ef33eb329a103ab17e6c12.ctex"]
 
 [params]
 

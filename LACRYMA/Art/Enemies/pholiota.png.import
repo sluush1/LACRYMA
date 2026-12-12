@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bn4d8yv1te3b8"
-path="res://.godot/imported/whill.png-b2b38f12f28371ac15a34394abb1969a.ctex"
+uid="uid://cqhgknhalhbcj"
+path="res://.godot/imported/pholiota.png-5536e2772734df66d59bdeccbbf26030.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/whill.png"
-dest_files=["res://.godot/imported/whill.png-b2b38f12f28371ac15a34394abb1969a.ctex"]
+source_file="res://Art/Enemies/pholiota.png"
+dest_files=["res://.godot/imported/pholiota.png-5536e2772734df66d59bdeccbbf26030.ctex"]
 
 [params]
 

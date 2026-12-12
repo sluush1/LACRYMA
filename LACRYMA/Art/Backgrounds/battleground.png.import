@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxsbortepyoud"
-path="res://.godot/imported/pixil-frame-0 (44).png-696a875724c2dfc273570715fa48bac5.ctex"
+uid="uid://j84058wg8vpd"
+path="res://.godot/imported/battleground.png-5f064bef51938fed91058165c640b940.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/pixil-frame-0 (44).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (44).png-696a875724c2dfc273570715fa48bac5.ctex"]
+source_file="res://Art/Backgrounds/battleground.png"
+dest_files=["res://.godot/imported/battleground.png-5f064bef51938fed91058165c640b940.ctex"]
 
 [params]
 

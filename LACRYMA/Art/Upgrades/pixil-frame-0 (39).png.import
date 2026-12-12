@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b847n5lgxjpn8"
-path="res://.godot/imported/chihiro.png-0d7b7c4fc43a57c90886bad79c7e8519.ctex"
+uid="uid://b4krrrnx3c5rq"
+path="res://.godot/imported/pixil-frame-0 (39).png-407e62e1d596e513ae24c90c7aa2a0f2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/chihiro.png"
-dest_files=["res://.godot/imported/chihiro.png-0d7b7c4fc43a57c90886bad79c7e8519.ctex"]
+source_file="res://Art/Upgrades/pixil-frame-0 (39).png"
+dest_files=["res://.godot/imported/pixil-frame-0 (39).png-407e62e1d596e513ae24c90c7aa2a0f2.ctex"]
 
 [params]
 

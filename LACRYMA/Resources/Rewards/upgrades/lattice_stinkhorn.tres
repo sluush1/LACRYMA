@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://xh26isk5lxb3"]
 
 [ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://Code/gradestuff.gd" id="1_cxfci"]
-[ext_resource type="Texture2D" uid="uid://doyyrv8l0vwj4" path="res://Art/stinkhorn.png" id="1_jugtq"]
+[ext_resource type="Texture2D" uid="uid://doyyrv8l0vwj4" path="res://Art/Upgrades/stinkhorn.png" id="1_jugtq"]
 
 [resource]
 script = ExtResource("1_cxfci")

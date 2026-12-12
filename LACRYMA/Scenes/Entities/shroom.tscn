@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://lrc1todi8n8b"]
 
 [ext_resource type="Script" uid="uid://vlrgga8eh5uf" path="res://Code/shroom.gd" id="1_myc63"]
-[ext_resource type="Texture2D" uid="uid://0ekxu5xqyi4b" path="res://Art/shroom.png" id="2_b2kvh"]
+[ext_resource type="Texture2D" uid="uid://0ekxu5xqyi4b" path="res://Art/Enemies/shroom.png" id="2_b2kvh"]
 [ext_resource type="Script" uid="uid://b3i2ojjajmand" path="res://Code/hp_label.gd" id="3_t5y8l"]
 
 [node name="Enemy" type="Node2D" unique_id=21027197]

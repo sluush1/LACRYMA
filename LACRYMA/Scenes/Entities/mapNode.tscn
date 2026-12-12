@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b4h6s5r2rgxri"]
 
-[ext_resource type="Texture2D" uid="uid://c0kc5hyks51ku" path="res://Art/Icon.png" id="1_2n7ul"]
+[ext_resource type="Texture2D" uid="uid://c0kc5hyks51ku" path="res://Art/Map/Icon.png" id="1_2n7ul"]
 [ext_resource type="Script" uid="uid://bdhx1f7aa44w7" path="res://Code/2ndCon.gd" id="2_yj3nh"]
 [ext_resource type="PackedScene" uid="uid://cn0bccgn81wnu" path="res://Scenes/battle.tscn" id="3_sw2us"]
 [ext_resource type="PackedScene" uid="uid://dtxv4qdom04sj" path="res://Scenes/REWARD.tscn" id="4_wtlul"]

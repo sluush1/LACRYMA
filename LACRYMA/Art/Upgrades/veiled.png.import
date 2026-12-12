@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d4f7k3qdiodcj"
-path="res://.godot/imported/Kinoko.png-0c767178be0b86270598854495e72cdc.ctex"
+uid="uid://618f6iohlcyb"
+path="res://.godot/imported/veiled.png-fea2ac7a9876944b0960f45931c68f11.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Kinoko.png"
-dest_files=["res://.godot/imported/Kinoko.png-0c767178be0b86270598854495e72cdc.ctex"]
+source_file="res://Art/Upgrades/veiled.png"
+dest_files=["res://.godot/imported/veiled.png-fea2ac7a9876944b0960f45931c68f11.ctex"]
 
 [params]
 

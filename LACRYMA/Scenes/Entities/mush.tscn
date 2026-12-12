@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dmjfjl10r4tk5"]
 
 [ext_resource type="Script" uid="uid://cuie06ppy55r7" path="res://Code/mush.gd" id="1_afpow"]
-[ext_resource type="Texture2D" uid="uid://cc2m87s2h2yet" path="res://Art/mush.png" id="2_287tu"]
+[ext_resource type="Texture2D" uid="uid://cc2m87s2h2yet" path="res://Art/Enemies/mush.png" id="2_287tu"]
 [ext_resource type="Script" uid="uid://b3i2ojjajmand" path="res://Code/hp_label.gd" id="3_afpow"]
 
 [node name="Enemy" type="Node2D" unique_id=21027197]

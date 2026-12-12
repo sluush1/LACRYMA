@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cqhgknhalhbcj"
-path="res://.godot/imported/pholiota.png-a6b73bc33ac97f2b02d64bd70519146c.ctex"
+uid="uid://cc2m87s2h2yet"
+path="res://.godot/imported/mush.png-8b5fa2af34dcb20a6347244f0a08244b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/pholiota.png"
-dest_files=["res://.godot/imported/pholiota.png-a6b73bc33ac97f2b02d64bd70519146c.ctex"]
+source_file="res://Art/Enemies/mush.png"
+dest_files=["res://.godot/imported/mush.png-8b5fa2af34dcb20a6347244f0a08244b.ctex"]
 
 [params]
 

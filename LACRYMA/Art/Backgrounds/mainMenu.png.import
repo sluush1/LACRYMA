@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b30idwexjvkta"
-path="res://.godot/imported/pixil-frame-0 (40).png-902f5531f238dbafeae10678a091991f.ctex"
+uid="uid://bxyysou2n068b"
+path="res://.godot/imported/mainMenu.png-7441c278cd631901c4908ce484373021.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/pixil-frame-0 (40).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (40).png-902f5531f238dbafeae10678a091991f.ctex"]
+source_file="res://Art/Backgrounds/mainMenu.png"
+dest_files=["res://.godot/imported/mainMenu.png-7441c278cd631901c4908ce484373021.ctex"]
 
 [params]
 

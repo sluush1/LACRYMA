@@ -7,5 +7,5 @@
 script = ExtResource("1_yppem")
 title = "Devil's Fingers"
 pic = ExtResource("1_gepno")
-desc = "Deal 30% more damage to burning enemies, but 30% less to non-burning enemies."
+desc = "Deal more damage to burning enemies, but less to non-burning enemies."
 metadata/_custom_type_script = "uid://crh1sfkm4o10v"

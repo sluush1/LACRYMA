@@ -121,6 +121,7 @@ func determineMeter() -> void:
 
 	
 func hurt(atk, amount: int, stat = null):
+	var atkMult = 1
 	d = false
 	atk = roundi(atk)
 	setvar("selectable", true)
@@ -134,15 +135,27 @@ func hurt(atk, amount: int, stat = null):
 	setvar("selectable", false)
 	syke()
 	for i in targets.size():
+		
+		#Amethyst Deceiver
 		if Manage.upgrades.has("Amethyst Deceiver"):
 			if !randi_range(0,3):
 				d = true
-				atk /= 2
+				atkMult *= 0.5
 				say("Kinoko was deceived")
 				await interact
-		targets[i].health -= atk
-		say("Kinoko dealt " + str(atk) + " damage to " + targets[i].nombre)
+				
+		#Devil's Fingers
+		if Manage.upgrades.has("Devil's Fingers"):
+			if targets[i].stats.has("burned"):
+				atkMult *= 1.5
+			else:
+				atkMult *= (1/1.3)
+				
+		var damage = atk * atkMult
+		targets[i].health -= damage
+		say("Kinoko dealt " + str(damage) + " damage to " + targets[i].nombre)
 		await interact
+		
 		if targets[i].health <= 0:
 			say(targets[i].nombre + " is dead")
 			dead(targets[i])

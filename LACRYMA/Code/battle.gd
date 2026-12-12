@@ -121,9 +121,8 @@ func determineMeter() -> void:
 
 	
 func hurt(atk, amount: int, stat = null):
-	var atkMult = 1
-	d = false
-	atk = roundi(atk)
+	var atkMult
+	#atk = roundi(atk)
 	setvar("selectable", true)
 	hyde()
 	if tainer.get_child_count() >= amount:
@@ -136,10 +135,11 @@ func hurt(atk, amount: int, stat = null):
 	syke()
 	for i in targets.size():
 		
+		atkMult = 1
+		
 		#Amethyst Deceiver
 		if Manage.upgrades.has("Amethyst Deceiver"):
 			if !randi_range(0,3):
-				d = true
 				atkMult *= 0.5
 				say("Kinoko was deceived")
 				await interact
@@ -151,7 +151,7 @@ func hurt(atk, amount: int, stat = null):
 			else:
 				atkMult *= (1/1.3)
 				
-		var damage = atk * atkMult
+		var damage = roundi(atk * atkMult)
 		targets[i].health -= damage
 		say("Kinoko dealt " + str(damage) + " damage to " + targets[i].nombre)
 		await interact
@@ -170,14 +170,13 @@ func hurt(atk, amount: int, stat = null):
 			if stat == "burned":
 				statcolor(stat, targets[i]);
 			await interact
+			
+			#Lattice Stinkhorn
 			if Manage.upgrades.has("Lattice Stinkhorn"):
 				phil.stats.append("poison")
 				#statcolor("poison",phil)
 				phil.poison += 1
 				await say("Kinoko was poisoned")
-		if d:
-			atk *= 2
-			d = false
 	targets.clear()
 
 

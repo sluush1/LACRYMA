@@ -67,5 +67,4 @@ func dead():
 		Manage.upgrades.erase("Scarlet Pouch")
 		health = int(Manage.maxhp * .8)
 		await battle.say("Kinoko was revived")
-		battle.determineMeter()
 		

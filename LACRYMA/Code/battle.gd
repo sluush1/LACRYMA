@@ -295,7 +295,7 @@ func eHurt(attacker, target, stat = null):
 	attacker.sprite.modulate = Color(1,1,1,1)
 	if target.health <= 0:
 		say(target.nombre + " is dead")
-		target.dead()
+		await target.dead()
 		await interact
 	endTurn(attacker);
 	

@@ -12,6 +12,9 @@ func _ready() -> void:
 		newCon.position = tainer.get_child(i).position
 	Manage.end.emit()
 
+	if !MapMusicManager.music_player.playing:
+		MapMusicManager.music_player.play()
+	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	pass

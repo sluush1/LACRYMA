@@ -34,8 +34,8 @@ func sceneChange(url: PackedScene, hide: bool = true):
 	var next: Node = url.instantiate()
 	get_tree().root.add_child(next)
 	world.push_back(next)
-	
-
+	if !MapMusicManager.music_player.playing:
+		MapMusicManager.music_player.play()
 func fight(battle: PackedScene, amt: int):
 	var top: Node = world.back() if not world.is_empty() else get_tree().current_scene
 	if top:
@@ -68,4 +68,6 @@ func sceneBack(amt = 1):
 	if resumed_scene is CanvasItem:
 		resumed_scene.show()
 	end.emit()
+	if !MapMusicManager.music_player.playing:
+		MapMusicManager.music_player.play()
 	

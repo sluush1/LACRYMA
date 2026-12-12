@@ -15,6 +15,9 @@ func _ready() -> void:
 		newCard.desc.text = thing.desc
 		newCard.myself = thing
 		newCard.global_position = get_child(i).global_position - (newCard.size / 2.0)
+
+	if !MapMusicManager.music_player.playing:
+		MapMusicManager.music_player.play()
 		
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

@@ -5,6 +5,8 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	if Manage.skilllist.has("Smite"):
+		Manage.skilllist.erase("Smite")
 	options.shuffle()
 	one.image.texture = null
 	one.title.text = options[0].title
@@ -16,6 +18,9 @@ func _ready() -> void:
 	two.desc.text = options[1].desc
 	two.myself = options[1]
 	two.skill = true
+
+	if !MapMusicManager.music_player.playing:
+		MapMusicManager.music_player.play()
 	
 	pass # Replace with function body.
 

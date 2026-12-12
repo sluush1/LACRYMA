@@ -7,5 +7,5 @@
 script = ExtResource("1_0qjyy")
 title = "Cordyceps Militaris"
 pic = ExtResource("1_8kxnk")
-desc = "Every turn enemies deal 5% more damage"
+desc = "Enemies deal exponentially more damage as the battle progresses."
 metadata/_custom_type_script = "uid://crh1sfkm4o10v"

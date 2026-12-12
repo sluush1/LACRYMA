@@ -65,6 +65,7 @@ func dead():
 			get_tree().quit()
 	else:
 		Manage.upgrades.erase("Scarlet Pouch")
-		health = int(Manage.maxhp * .8)
+		Manage.maxhp = roundi(Manage.maxhp * 0.75)
+		health = Manage.maxhp
 		await battle.say("Kinoko was revived")
 		

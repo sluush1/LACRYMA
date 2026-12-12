@@ -18,6 +18,9 @@ func _ready() -> void:
 	opt2 = reward[1]
 	one.text = opt1
 	two.text = opt2
+	
+	if !MapMusicManager.music_player.playing:
+		MapMusicManager.music_player.play()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

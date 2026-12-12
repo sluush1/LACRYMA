@@ -33,7 +33,13 @@ var qi = 0
 var d = false
 var c = false
 var cc;
+var turnNum = 0;
 
+#Violet Pouch Variables
+var pouchThreshold;
+var pouchVolatile = true;
+
+#Status Effect Colors
 var burned = Color(1.0, 0.647, 0.0, 1.0)
 var vitalized = Color(0,1,0,1)
 var poison = Color("a71faf")
@@ -44,6 +50,8 @@ signal selected;
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	togButtons(true)
+	pouchThreshold = phil.health
+	MapMusicManager.music_player.stop()
 	var list = [shroom,mush,pho,shroom,mush,pho,shroom,mush,pho]
 	ttext.text = "";
 	if Manage.teer != 0:
@@ -85,7 +93,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	pass
+	MapMusicManager.music_player.stop()
 
 
 
@@ -162,13 +170,13 @@ func hurt(atk, amount: int, stat = null):
 			await interact
 		elif stat != null and stat != "":
 			targets[i].stats.append(stat)
-			say(targets[i].nombre + " is " + stat)
 			if stat == "poison":
 				targets[i].poison += 1
 			if stat == "vitalized":
 				targets[i].vitalized = true
 			if stat == "burned":
 				statcolor(stat, targets[i]);
+			say(targets[i].nombre + " is " + stat)
 			await interact
 			
 			#Lattice Stinkhorn
@@ -177,6 +185,8 @@ func hurt(atk, amount: int, stat = null):
 				#statcolor("poison",phil)
 				phil.poison += 1
 				await say("Kinoko was poisoned")
+				
+	turnNum += 1
 	targets.clear()
 
 
@@ -297,6 +307,10 @@ func eHurt(attacker, target, stat = null):
 			say("The enemy dealt extra damage")
 			await interact
 			
+	if Manage.upgrades.has("Cordyceps Militaris"):
+		var cordMult = pow(1.1, turnNum)
+		atkMult *= cordMult
+			
 	#Devil's Cigar
 	if Manage.upgrades.has("Devil's Cigar"):
 		if attacker.stats.has("burned"):
@@ -323,6 +337,16 @@ func eHurt(attacker, target, stat = null):
 	attacker.sprite.modulate = Color(1,0.8,0.8,1)
 	say(attacker.nombre + " dealt " + str(int(damage)) + " damage to " + target.nombre)
 	await interact
+	
+	#Violet Pouch
+	if Manage.upgrades.has("Violet Pouch"):
+		if target.health < pouchThreshold / 2 and pouchVolatile and target.health > 0:
+			for i in EnemyList.size() - 1:
+				EnemyList[i].stats.append("vitalized")
+				EnemyList[i].vitalized = true
+			pouchVolatile = false
+			say("Your violet pouch is releasing spores!")
+			await interact
 	
 	#Apply Status Effects
 	if stat != null:

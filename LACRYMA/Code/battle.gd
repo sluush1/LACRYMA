@@ -322,7 +322,7 @@ func eHurt(attacker, target, stat = null):
 	#Handle Death
 	if target.health <= 0:
 		say(target.nombre + " is dead")
-		target.dead()
+		await target.dead()
 		await interact
 	endTurn(attacker);
 	

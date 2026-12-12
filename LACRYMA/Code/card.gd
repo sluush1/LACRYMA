@@ -23,4 +23,5 @@ func _on_pressed() -> void:
 		Manage.sceneBack(2) # Replace with function body.
 	else:
 		Manage.skills.append(title.text)
+		Manage.skilllist.erase(myself)
 		Manage.sceneBack(2)

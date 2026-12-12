@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c7yf2ctddr64l"]
 
-[ext_resource type="Script" uid="uid://d4k2ff24wr13t" path="res://Code/upgrade.gd" id="1_47it6"]
+[ext_resource type="Script" uid="uid://cevee1wa2mvw" path="res://Code/upgrade.gd" id="1_47it6"]
 [ext_resource type="Resource" uid="uid://drbq6lut8374x" path="res://Resources/Rewards/upgrades/bleeding_tooth.tres" id="2_o0s84"]
 [ext_resource type="PackedScene" uid="uid://0muqpjhc5kb4" path="res://Scenes/Entities/card.tscn" id="3_d2ffm"]
 [ext_resource type="Resource" uid="uid://xh26isk5lxb3" path="res://Resources/Rewards/upgrades/lattice_stinkhorn.tres" id="3_uudjn"]

@@ -19,7 +19,10 @@ var playerTurn;
 func _ready() -> void:
 	speed = Manage.speed
 	attack = Manage.attack
-	health = Manage.health
+	if Manage.upgrades.has("Blue Pinkgill") and Manage.health < Manage.maxhp:
+		health = Manage.health
+	else: 
+		health = Manage.maxhp
 	mana = Manage.mana # Replace with function body.
 
 

@@ -72,6 +72,7 @@ text = "Attack"
 script = ExtResource("5_lrv64")
 
 [node name="turnLabel" type="Label" parent="." unique_id=1678337932]
+visible = false
 offset_left = 286.0
 offset_top = 88.0
 offset_right = 469.0

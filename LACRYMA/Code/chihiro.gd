@@ -14,7 +14,7 @@ var stats = []
 var poison;
 var vitalized;
 var playerTurn;
-var battle: Node = null;
+var battle;
 const HOVER_COLOR := Color(off, off, off, 1.0)
 const NORMAL_COLOR := Color(1.0, 1.0, 1.0, 1.0)
 var selectable;
@@ -23,9 +23,8 @@ const level = 2;
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	battle.enemyAmount = 1;
+	get_parent().get_parent().enemyAmount = 1;
 	show() # Replace with function body.
-	battle.enemyAmount = 1
 	vitalized = false
 	poison = 0
 

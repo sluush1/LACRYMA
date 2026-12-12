@@ -1,0 +1,47 @@
+extends Sprite2D
+
+@onready var buton = $"../basicButton"
+@onready var hp = $"../philHP"
+@onready var mp = $"../mana"
+
+
+var speed;
+var health;
+var meter = 0;
+var attack;
+var battle;
+var nombre = "Kinoko"
+var stats = []
+var mana;
+
+var playerTurn;
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	speed = Manage.speed
+	attack = Manage.attack
+	health = Manage.health
+	mana = Manage.mana # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(_delta: float) -> void:
+	hp.text = str(health);
+	mp.text = str(mana)
+	
+func turn():
+	meter = 0;
+	battle.ttext.text = ""
+	
+	if Manage.upgrades.has("Veiled Lady"):
+		if !randi_range(0,9):
+			await battle.say("Kinoko's turn was skipped")
+			battle.determineMeter()
+			return
+	battle.togButtons(false)
+func dead():
+	if Manage.teer != 0:	
+		await battle.say("you lose")
+		get_tree().quit()
+	else:
+		await battle.say("You Win!")
+		get_tree().quit()

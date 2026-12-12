@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://xh26isk5lxb3"]
+
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://GRadestuff/gradestuff.gd" id="1_cxfci"]
+[ext_resource type="Texture2D" uid="uid://doyyrv8l0vwj4" path="res://Art/stinkhorn.png" id="1_jugtq"]
+
+[resource]
+script = ExtResource("1_cxfci")
+title = "Lattice Stinkhorn"
+pic = ExtResource("1_jugtq")
+desc = "When you inflict a status effect, gain 1 stack of poison."
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://8hat6oitrvvc"]
+
+[ext_resource type="Script" uid="uid://blg5nc463xp5g" path="res://Code/map.gd" id="1_p3ir5"]
+[ext_resource type="PackedScene" uid="uid://b4h6s5r2rgxri" path="res://Scenes/mapNode.tscn" id="2_p3ir5"]
+[ext_resource type="AudioStream" uid="uid://d371foojna2o0" path="res://Sound/Title Screen.wav" id="2_q0mm3"]
+
+[node name="Map" type="Node2D" unique_id=2047836818]
+script = ExtResource("1_p3ir5")
+stage = ExtResource("2_p3ir5")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1502835012]
+stream = ExtResource("2_q0mm3")
+autoplay = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=252669371]
+offset_right = 1152.0
+offset_bottom = 648.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1697667034]
+
+[node name="Marker2D" type="Marker2D" parent="Node2D" unique_id=534834258]
+position = Vector2(547, 74)
+
+[node name="Marker2D2" type="Marker2D" parent="Node2D" unique_id=193139460]
+position = Vector2(346, 105)
+
+[node name="Marker2D3" type="Marker2D" parent="Node2D" unique_id=926917877]
+position = Vector2(181, 181)
+
+[node name="Marker2D4" type="Marker2D" parent="Node2D" unique_id=189791533]
+position = Vector2(321, 252)
+
+[node name="Marker2D5" type="Marker2D" parent="Node2D" unique_id=1812550314]
+position = Vector2(475, 270)
+
+[node name="Marker2D6" type="Marker2D" parent="Node2D" unique_id=1899761459]
+position = Vector2(650, 282)
+
+[node name="Marker2D7" type="Marker2D" parent="Node2D" unique_id=1240819666]
+position = Vector2(783, 355)
+
+[node name="Marker2D8" type="Marker2D" parent="Node2D" unique_id=647981120]
+position = Vector2(852, 440)
+
+[node name="Marker2D9" type="Marker2D" parent="Node2D" unique_id=723645920]
+position = Vector2(790, 527)
+
+[node name="Marker2D10" type="Marker2D" parent="Node2D" unique_id=314180299]
+position = Vector2(647, 578)

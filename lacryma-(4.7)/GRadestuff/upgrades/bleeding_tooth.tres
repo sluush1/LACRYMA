@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://drbq6lut8374x"]
+
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://GRadestuff/gradestuff.gd" id="1_eyriv"]
+[ext_resource type="Texture2D" uid="uid://bsjf4q1djeypn" path="res://Art/bleedingtooth.png" id="1_roshy"]
+
+[resource]
+script = ExtResource("1_eyriv")
+title = "Bleeding Tooth"
+pic = ExtResource("1_roshy")
+desc = "Enemy attacks inflict bleed. While bleeding, you take more damage."
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

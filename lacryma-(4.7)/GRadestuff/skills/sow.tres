@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillStuff" format=3 uid="uid://cvc3wnl476xm3"]
+
+[ext_resource type="Script" uid="uid://d0vdpjlgokob5" path="res://GRadestuff/skillStuff.gd" id="1_lm3st"]
+
+[resource]
+script = ExtResource("1_lm3st")
+title = "Sow"
+desc = "deal 120% damage and vitalize 1 enemy"
+dmg = 1.2
+targets = 1
+stat = "vitalized"
+value = 3
+metadata/_custom_type_script = "uid://d0vdpjlgokob5"

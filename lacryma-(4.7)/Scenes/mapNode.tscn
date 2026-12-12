@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b4h6s5r2rgxri"]
+
+[ext_resource type="Texture2D" uid="uid://c0kc5hyks51ku" path="res://Art/Icon.png" id="1_2n7ul"]
+[ext_resource type="Script" uid="uid://bdhx1f7aa44w7" path="res://Code/2ndCon.gd" id="2_yj3nh"]
+[ext_resource type="PackedScene" uid="uid://cn0bccgn81wnu" path="res://Scenes/battle.tscn" id="3_sw2us"]
+[ext_resource type="PackedScene" uid="uid://dtxv4qdom04sj" path="res://Scenes/REWARD.tscn" id="4_wtlul"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0lqii"]
+radius = 29.092611
+
+[node name="2ndCon" type="Sprite2D" unique_id=1293136106]
+texture = ExtResource("1_2n7ul")
+script = ExtResource("2_yj3nh")
+battle = ExtResource("3_sw2us")
+reward = ExtResource("4_wtlul")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1937385315]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=545784357]
+position = Vector2(-2.0291748, -5.411125)
+shape = SubResource("CircleShape2D_0lqii")
+
+[node name="MapNode" type="Node2D" parent="." unique_id=1293973396]
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

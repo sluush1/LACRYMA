@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SkillStuff" format=3 uid="uid://cofgy10nkoep3"]
+
+[ext_resource type="Script" uid="uid://d0vdpjlgokob5" path="res://GRadestuff/skillStuff.gd" id="1_4k384"]
+
+[resource]
+script = ExtResource("1_4k384")
+title = "Reap"
+desc = "Deal 80% damage to 1 enemy and heal for half the damage done"
+dmg = 0.8
+targets = 1
+value = 2
+metadata/_custom_type_script = "uid://d0vdpjlgokob5"

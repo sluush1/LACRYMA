@@ -185,7 +185,7 @@ func win():
 		togButtons(true)
 		await interact
 		if Manage.upgrades.has("Blue Pinkgill"):
-			Manage.hp = phil.health
+			Manage.health = phil.health
 		Manage.stopFighting()
 	else:
 		await say("You Lose")

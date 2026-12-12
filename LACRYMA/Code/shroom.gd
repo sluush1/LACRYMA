@@ -1,6 +1,8 @@
 extends Node2D
 @onready var hp = $HPLabel
 @onready var sprite = $Sprite2D
+@onready var poisonLabel = $Poison
+@onready var vitalizeLabel = $Vitalize
 
 const off = 1.1
 var nombre = "Shroom";
@@ -9,6 +11,8 @@ var speed = randi_range(5,9)
 var health = 200;
 var meter = 0
 var stats = []
+var poison;
+var vitalized;
 var playerTurn;
 var battle: Node = null;
 const HOVER_COLOR := Color(off, off, off, 1.0)
@@ -19,13 +23,22 @@ var level = 1;
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	show() # Replace with function body.
+	vitalized = false
+	poison = 0
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	if is_instance_valid(hp):
 		hp.word = health
+	if vitalized:
+		vitalizeLabel.text = "+"
+	else:
+		vitalizeLabel.text = ""
+	if poison:
+		poisonLabel.text = str(poison)
+	else:
+		poisonLabel.text = ""
 
 
 

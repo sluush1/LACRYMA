@@ -1,6 +1,8 @@
 extends Node2D
 @onready var hp = $HPLabel
 @onready var sprite = $Sprite2D
+@onready var poisonLabel = $Poison
+@onready var vitalizeLabel = $Vitalize
 
 const off = 1.1
 const nombre = "Chihiro";
@@ -9,6 +11,8 @@ var speed = 8;
 var health = 367;
 var meter = 0
 var stats = []
+var poison;
+var vitalized;
 var playerTurn;
 var battle: Node = null;
 const HOVER_COLOR := Color(off, off, off, 1.0)
@@ -21,12 +25,24 @@ const level = 2;
 func _ready() -> void:
 	battle.enemyAmount = 1;
 	show() # Replace with function body.
+	battle.enemyAmount = 1
+	vitalized = false
+	poison = 0
+
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	if is_instance_valid(hp):
 		hp.word = health
+	if vitalized:
+		vitalizeLabel.text = "+"
+	else:
+		vitalizeLabel.text = ""
+	if poison:
+		poisonLabel.text = str(poison)
+	else:
+		poisonLabel.text = ""
 
 
 

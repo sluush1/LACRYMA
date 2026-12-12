@@ -20,6 +20,26 @@ offset_bottom = -128.0
 text = "200"
 script = ExtResource("3_c7le7")
 
+[node name="Poison" type="Label" parent="." unique_id=22094984]
+offset_left = -9.0
+offset_top = -142.0
+offset_right = 4.0
+offset_bottom = -119.0
+theme_override_colors/font_color = Color(0.654902, 0.12156863, 0.6862745, 1)
+theme_override_font_sizes/font_size = 16
+text = "0"
+horizontal_alignment = 1
+
+[node name="Vitalize" type="Label" parent="." unique_id=1933520322]
+offset_left = -12.0
+offset_top = -161.0
+offset_right = 6.0
+offset_bottom = -135.0
+theme_override_colors/font_color = Color(0.108130455, 1, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "+"
+horizontal_alignment = 1
+
 [node name="Area2D" type="Area2D" parent="." unique_id=1278932444]
 position = Vector2(-297, -601)
 

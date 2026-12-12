@@ -7,5 +7,5 @@
 script = ExtResource("1_apxs1")
 title = "Devil's Cigar"
 pic = ExtResource("1_f26b6")
-desc = "Burning enemies deal 30% less damage, but enemy attacks have a 10% chance to burn you."
+desc = "Burning enemies deal less damage, but enemy attacks have a chance to burn you."
 metadata/_custom_type_script = "uid://crh1sfkm4o10v"

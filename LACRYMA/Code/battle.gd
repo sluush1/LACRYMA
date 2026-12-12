@@ -141,7 +141,7 @@ func hurt(atk, amount: int, stat = null):
 				say("Kinoko was deceived")
 				await interact
 		targets[i].health -= atk
-		say("kinoko dealt " + str(atk) + " damage to " + targets[i].nombre)
+		say("Kinoko dealt " + str(atk) + " damage to " + targets[i].nombre)
 		await interact
 		if targets[i].health <= 0:
 			say(targets[i].nombre + " is dead")
@@ -150,7 +150,12 @@ func hurt(atk, amount: int, stat = null):
 		elif stat != null and stat != "":
 			targets[i].stats.append(stat)
 			say(targets[i].nombre + " is " + stat)
-			statcolor(stat, targets[i]);
+			if stat == "poison":
+				targets[i].poison += 1
+			if stat == "vitalized":
+				targets[i].vitalized = true
+			if stat == "burned":
+				statcolor(stat, targets[i]);
 			await interact
 			if Manage.upgrades.has("Lattice Stinkhorn"):
 				phil.stats.append("poison")
@@ -225,7 +230,8 @@ func statcolor(stat, target):
 	target.hp.add_theme_color_override("font_color", get(stat))
 
 func endTurn(ent):
-	var change = randi_range(20,100)
+	var burnValue = randi_range(20,100)
+	var vitValue = randi_range(20, 100)
 	if ent.stats.has("poison"):
 		var h = int(Manage.maxhp * (float(ent.stats.count("poison"))/50.0))
 		ent.health -= h
@@ -237,8 +243,8 @@ func endTurn(ent):
 			if tainer.get_child_count() > 0 and phil.health > 0:
 				determineMeter()
 	if ent.stats.has("burned"):
-		ent.health -= change;
-		say(ent.nombre + " took " + str(change) + " damage from burned")
+		ent.health -= burnValue;
+		say(ent.nombre + " took " + str(burnValue) + " damage from burned")
 		await interact
 		if ent.health <= 0:
 			say(ent.nombre + " is dead.")
@@ -248,8 +254,8 @@ func endTurn(ent):
 				determineMeter()
 	if is_instance_valid(ent):
 		if ent.stats.has("vitalized"):
-			ent.health += change
-			say(ent.nombre + " healed " + str(change) + " from vitalized")
+			ent.health += vitValue
+			say(ent.nombre + " healed " + str(vitValue) + " from vitalized")
 			await interact
 		if tainer.get_child_count() > 0 and phil.health > 0:
 			determineMeter()
@@ -268,31 +274,53 @@ func dead(ent):
 #func await and or var class in true false null self signal const self enum 
 #int String bool Node Node2D Node3D float PackedScene Array Button Label Color ColorRect Sprite2D Marker2D 
 
+#Enemy Attacks
 func eHurt(attacker, target, stat = null):
-	d = false
+	var atkMult = 1
+	
+	#Bioluminescent Fungus
 	if Manage.upgrades.has("Bioluminescent Fungus"):
 		if !randi_range(0,3):
-			d = true
-			attacker.attack *= 2
+			atkMult *= 2
 			say("The enemy dealt extra damage")
 			await interact
-	cc = attacker.attack * (1 + (float(phil.stats.count("bleed"))/15.0))
-	target.health -= cc;
-	target.health = roundi(target.health)
-	attacker.sprite.modulate = Color(1,0.8,0.8,1)
-	say(attacker.nombre + " dealt " + str(int(cc)) + " damage to " + target.nombre)
-	await interact
+			
+	#Devil's Cigar
+	if Manage.upgrades.has("Devil's Cigar"):
+		if attacker.stats.has("burned"):
+			atkMult *= (1/1.3)
+		if !randi_range(0,4):
+			if !target.stats.has("burned"):
+				target.stats.append("burned")
+				statcolor("burned", target)
+				say("The Devil's Cigar burned you")
+				await interact
+			
+	#Handle Bleed Damage
+	atkMult *= (1 + (float(phil.stats.count("bleed"))/15.0))
+	
+	#Bleeding Tooth
 	if Manage.upgrades.has("Bleeding Tooth"):
 		phil.stats.append("bleed")
 		phil.bleed += 1
-	if d:
-		attacker.attack /= 2
-		d = false
+		
+	#Apply Damage
+	var damage = attacker.attack * atkMult
+	target.health -= damage;
+	target.health = roundi(target.health)
+	attacker.sprite.modulate = Color(1,0.8,0.8,1)
+	say(attacker.nombre + " dealt " + str(int(damage)) + " damage to " + target.nombre)
+	await interact
+	
+	#Apply Status Effects
 	if stat != null:
 		target.stats.append(stat)
 		say(target.nombre + " is now " + stat)
 		await interact
+		
 	attacker.sprite.modulate = Color(1,1,1,1)
+	
+	#Handle Death
 	if target.health <= 0:
 		say(target.nombre + " is dead")
 		await target.dead()

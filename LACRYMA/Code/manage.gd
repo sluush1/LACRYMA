@@ -3,9 +3,9 @@ extends Node
 @export var skilllist: Array[Resource] = []
 
 var world: Array[Node] = []
-var teer = 9
-var upgrades = []
-var skills = ["Smite"]
+var teer = 0
+var upgrades = ["Brain Mushroom"]
+var skills = ["Smite","Gust"]
 var maxhp = 600
 var health = maxhp
 var speed = 8

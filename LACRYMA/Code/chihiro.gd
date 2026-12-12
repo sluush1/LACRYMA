@@ -19,6 +19,7 @@ const level = 2;
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	battle.enemyAmount = 1;
 	show() # Replace with function body.
 
 

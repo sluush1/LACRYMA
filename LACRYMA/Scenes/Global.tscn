@@ -19,10 +19,9 @@
 [ext_resource type="Resource" uid="uid://ce03lw3ywf5jc" path="res://Resources/Rewards/skills/obliterate.tres" id="17_gpcsf"]
 [ext_resource type="Resource" uid="uid://ddiigt2ntnxud" path="res://Resources/Rewards/skills/poison.tres" id="18_18nqb"]
 [ext_resource type="Resource" uid="uid://cofgy10nkoep3" path="res://Resources/Rewards/skills/reap.tres" id="19_kmpdd"]
-[ext_resource type="Resource" uid="uid://d0bvjxe0a2xib" path="res://Resources/Rewards/skills/smite.tres" id="20_64mou"]
 [ext_resource type="Resource" uid="uid://cvc3wnl476xm3" path="res://Resources/Rewards/skills/sow.tres" id="21_scb1i"]
 
 [node name="manage" type="Node2D" unique_id=796367881]
 script = ExtResource("1_6yl2a")
 upgradelist = Array[Resource]([ExtResource("2_dn05p"), ExtResource("3_auw0u"), ExtResource("4_56rvp"), ExtResource("5_2gjwo"), ExtResource("6_yl847"), ExtResource("7_aqyct"), ExtResource("8_upcey"), ExtResource("9_5va02"), ExtResource("10_40744"), ExtResource("11_3rnu4"), ExtResource("12_d6oel"), ExtResource("13_gpcsf")])
-skilllist = Array[Resource]([ExtResource("14_40744"), ExtResource("15_3rnu4"), ExtResource("16_d6oel"), ExtResource("17_gpcsf"), ExtResource("18_18nqb"), ExtResource("19_kmpdd"), ExtResource("20_64mou"), ExtResource("21_scb1i")])
+skilllist = Array[Resource]([ExtResource("14_40744"), ExtResource("15_3rnu4"), ExtResource("16_d6oel"), ExtResource("17_gpcsf"), ExtResource("18_18nqb"), ExtResource("19_kmpdd"), ExtResource("21_scb1i")])

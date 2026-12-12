@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b30idwexjvkta"
-path="res://.godot/imported/pixil-frame-0 (40).png-9c77c93f47ac7d896dd2a9382403c006.ctex"
+path="res://.godot/imported/scpouch.png-441458952bdf2801eb563427c831bb28.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Upgrades/pixil-frame-0 (40).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (40).png-9c77c93f47ac7d896dd2a9382403c006.ctex"]
+source_file="res://Art/Upgrades/scpouch.png"
+dest_files=["res://.godot/imported/scpouch.png-441458952bdf2801eb563427c831bb28.ctex"]
 
 [params]
 

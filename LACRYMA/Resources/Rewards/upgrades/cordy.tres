@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://bot18vcntcm82"]
+
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://Code/gradestuff.gd" id="1_0qjyy"]
+[ext_resource type="Texture2D" uid="uid://tpio0gvssnki" path="res://Art/Upgrades/cordy.png" id="1_8kxnk"]
+
+[resource]
+script = ExtResource("1_0qjyy")
+title = "Cordyceps Militaris"
+pic = ExtResource("1_8kxnk")
+desc = "Every turn enemies deal 5% more damage"
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://tpio0gvssnki"
-path="res://.godot/imported/pixil-frame-0 (38).png-9a8f0ea19bbd3c71c3f506bae3193cd9.ctex"
+uid="uid://b4krrrnx3c5rq"
+path="res://.godot/imported/pouch.png-c5bf664a4ffbd25c114818657d399e26.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/Upgrades/pixil-frame-0 (38).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (38).png-9a8f0ea19bbd3c71c3f506bae3193cd9.ctex"]
+source_file="res://Art/Upgrades/pouch.png"
+dest_files=["res://.godot/imported/pouch.png-c5bf664a4ffbd25c114818657d399e26.ctex"]
 
 [params]
 

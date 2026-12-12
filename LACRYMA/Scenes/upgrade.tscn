@@ -9,10 +9,15 @@
 [ext_resource type="Resource" uid="uid://jwjaiqh8562p" path="res://Resources/Rewards/upgrades/amythest.tres" id="6_3cn7b"]
 [ext_resource type="Resource" uid="uid://dn2klyoj156sx" path="res://Resources/Rewards/upgrades/blue_pinkgill.tres" id="7_gmttu"]
 [ext_resource type="Resource" uid="uid://c1b3cqto1llgq" path="res://Resources/Rewards/upgrades/brain.tres" id="8_2i7wj"]
+[ext_resource type="Resource" uid="uid://jtwnffrk06s4" path="res://Resources/Rewards/upgrades/devil's_fingers.tres" id="9_j0i4v"]
+[ext_resource type="Resource" uid="uid://d17alxgn7p7c6" path="res://Resources/Rewards/upgrades/pouch.tres" id="10_18rfs"]
+[ext_resource type="Resource" uid="uid://bot18vcntcm82" path="res://Resources/Rewards/upgrades/cordy.tres" id="11_kknrk"]
+[ext_resource type="Resource" uid="uid://brklef8vy4puv" path="res://Resources/Rewards/upgrades/cigar.tres" id="12_xlipm"]
+[ext_resource type="Resource" uid="uid://b5b2hja0xe2ic" path="res://Resources/Rewards/upgrades/scpouch.tres" id="13_nqdu5"]
 
 [node name="Upgrade" type="Node2D" unique_id=1493375634]
 script = ExtResource("1_47it6")
-upgrades = Array[Resource]([ExtResource("2_o0s84"), ExtResource("3_uudjn"), ExtResource("4_nxtxw"), ExtResource("5_nxtxw"), ExtResource("6_3cn7b"), ExtResource("7_gmttu"), ExtResource("8_2i7wj")])
+upgrades = Array[Resource]([ExtResource("2_o0s84"), ExtResource("3_uudjn"), ExtResource("4_nxtxw"), ExtResource("5_nxtxw"), ExtResource("6_3cn7b"), ExtResource("7_gmttu"), ExtResource("8_2i7wj"), ExtResource("9_j0i4v"), ExtResource("10_18rfs"), ExtResource("11_kknrk"), ExtResource("12_xlipm"), ExtResource("13_nqdu5")])
 card = ExtResource("3_d2ffm")
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=2062272365]

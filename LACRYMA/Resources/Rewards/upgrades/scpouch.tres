@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://b5b2hja0xe2ic"]
+
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://Code/gradestuff.gd" id="1_eywae"]
+[ext_resource type="Texture2D" uid="uid://b30idwexjvkta" path="res://Art/Upgrades/scpouch.png" id="1_ujhte"]
+
+[resource]
+script = ExtResource("1_eywae")
+title = "Scarlet Pouch"
+pic = ExtResource("1_ujhte")
+desc = "When you die, you are revived with 75% max health. This upgrade then disappears."
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

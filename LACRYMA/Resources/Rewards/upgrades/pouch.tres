@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://d17alxgn7p7c6"]
+
+[ext_resource type="Texture2D" uid="uid://b4krrrnx3c5rq" path="res://Art/Upgrades/pouch.png" id="1_8vfjn"]
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://Code/gradestuff.gd" id="1_ihc5r"]
+
+[resource]
+script = ExtResource("1_ihc5r")
+title = "Violet Pouch"
+pic = ExtResource("1_8vfjn")
+desc = "When you drop below 50% health, all enemies become vitalized."
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

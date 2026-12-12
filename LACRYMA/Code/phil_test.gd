@@ -56,9 +56,16 @@ func turn():
 			return
 	battle.togButtons(false)
 func dead():
-	if Manage.teer != 0:	
-		await battle.say("you lose")
-		get_tree().quit()
+	if !Manage.upgrades.has("Scarlet Pouch"):
+		if Manage.teer != 0:	
+			await battle.say("you lose")
+			get_tree().quit()
+		else:
+			await battle.say("You Win!")
+			get_tree().quit()
 	else:
-		await battle.say("You Win!")
-		get_tree().quit()
+		Manage.upgrades.erase("Scarlet Pouch")
+		health = int(Manage.maxhp * .8)
+		await battle.say("Kinoko was revived")
+		battle.determineMeter()
+		

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://jtwnffrk06s4"]
+
+[ext_resource type="Texture2D" uid="uid://1i3j2fuqyfah" path="res://Art/Upgrades/fingers.png" id="1_gepno"]
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://Code/gradestuff.gd" id="1_yppem"]
+
+[resource]
+script = ExtResource("1_yppem")
+title = "Devil's Fingers"
+pic = ExtResource("1_gepno")
+desc = "Deal 30% more damage to burning enemies, but 30% less to non-burning enemies."
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

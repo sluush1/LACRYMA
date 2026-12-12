@@ -230,7 +230,8 @@ func statcolor(stat, target):
 	target.hp.add_theme_color_override("font_color", get(stat))
 
 func endTurn(ent):
-	var change = randi_range(20,100)
+	var burnValue = randi_range(20,100)
+	var vitValue = randi_range(20, 100)
 	if ent.stats.has("poison"):
 		var h = int(Manage.maxhp * (float(ent.stats.count("poison"))/50.0))
 		ent.health -= h
@@ -242,8 +243,8 @@ func endTurn(ent):
 			if tainer.get_child_count() > 0 and phil.health > 0:
 				determineMeter()
 	if ent.stats.has("burned"):
-		ent.health -= change;
-		say(ent.nombre + " took " + str(change) + " damage from burned")
+		ent.health -= burnValue;
+		say(ent.nombre + " took " + str(burnValue) + " damage from burned")
 		await interact
 		if ent.health <= 0:
 			say(ent.nombre + " is dead.")
@@ -253,8 +254,8 @@ func endTurn(ent):
 				determineMeter()
 	if is_instance_valid(ent):
 		if ent.stats.has("vitalized"):
-			ent.health += change
-			say(ent.nombre + " healed " + str(change) + " from vitalized")
+			ent.health += vitValue
+			say(ent.nombre + " healed " + str(vitValue) + " from vitalized")
 			await interact
 		if tainer.get_child_count() > 0 and phil.health > 0:
 			determineMeter()

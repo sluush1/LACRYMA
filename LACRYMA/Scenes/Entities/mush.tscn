@@ -13,12 +13,32 @@ scale = Vector2(1.5943577, 1.5943581)
 texture = ExtResource("2_287tu")
 
 [node name="HPLabel" type="Label" parent="." unique_id=1839698860]
-offset_left = -22.0
-offset_top = -133.0
-offset_right = 18.0
-offset_bottom = -110.0
+offset_left = -24.0
+offset_top = -135.0
+offset_right = 16.0
+offset_bottom = -112.0
 text = "200"
 script = ExtResource("3_afpow")
+
+[node name="Poison" type="Label" parent="." unique_id=175959556]
+offset_left = 6.0
+offset_top = -126.0
+offset_right = 19.0
+offset_bottom = -103.0
+theme_override_colors/font_color = Color(0.654902, 0.12156863, 0.6862745, 1)
+theme_override_font_sizes/font_size = 16
+text = "0"
+horizontal_alignment = 1
+
+[node name="Vitalize" type="Label" parent="." unique_id=281045621]
+offset_left = 3.0
+offset_top = -147.0
+offset_right = 21.0
+offset_bottom = -121.0
+theme_override_colors/font_color = Color(0.108130455, 1, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "+"
+horizontal_alignment = 1
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1278932444]
 position = Vector2(-295, -598)

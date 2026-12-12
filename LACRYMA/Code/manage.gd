@@ -5,15 +5,13 @@ extends Node
 var world: Array[Node] = []
 var teer = 9
 var upgrades = []
-var skills = ["Smite"]
+var skills = ["Smite", "Poison", "Fire Strike", "Sow"]
 var maxhp = 600
 var health = maxhp
 var speed = 8
 var attack = 250
 var mana = 10
 signal end;
-
-
 
 
 # Called when the node enters the scene tree for the first time.

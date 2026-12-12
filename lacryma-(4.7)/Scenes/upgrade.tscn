@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://c7yf2ctddr64l"]
+
+[ext_resource type="Script" uid="uid://cevee1wa2mvw" path="res://Scenes/upgrade.gd" id="1_47it6"]
+[ext_resource type="Resource" uid="uid://drbq6lut8374x" path="res://GRadestuff/upgrades/bleeding_tooth.tres" id="2_o0s84"]
+[ext_resource type="PackedScene" uid="uid://0muqpjhc5kb4" path="res://GRadestuff/card.tscn" id="3_d2ffm"]
+[ext_resource type="Resource" uid="uid://xh26isk5lxb3" path="res://GRadestuff/upgrades/lattice_stinkhorn.tres" id="3_uudjn"]
+[ext_resource type="Resource" uid="uid://lrb6cks0fso6" path="res://GRadestuff/upgrades/veiled_lady.tres" id="4_nxtxw"]
+[ext_resource type="Resource" uid="uid://cvmuubj7ic8os" path="res://GRadestuff/upgrades/bioluminescent.tres" id="5_nxtxw"]
+[ext_resource type="Resource" uid="uid://jwjaiqh8562p" path="res://GRadestuff/upgrades/amythest.tres" id="6_3cn7b"]
+[ext_resource type="Resource" uid="uid://dn2klyoj156sx" path="res://GRadestuff/upgrades/blue_pinkgill.tres" id="7_gmttu"]
+[ext_resource type="Resource" uid="uid://c1b3cqto1llgq" path="res://GRadestuff/upgrades/brain.tres" id="8_2i7wj"]
+
+[node name="Upgrade" type="Node2D" unique_id=1493375634]
+script = ExtResource("1_47it6")
+upgrades = Array[Resource]([ExtResource("2_o0s84"), ExtResource("3_uudjn"), ExtResource("4_nxtxw"), ExtResource("5_nxtxw"), ExtResource("6_3cn7b"), ExtResource("7_gmttu"), ExtResource("8_2i7wj")])
+card = ExtResource("3_d2ffm")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=2062272365]
+position = Vector2(219.25, 324)
+
+[node name="Marker2D2" type="Marker2D" parent="." unique_id=144677599]
+position = Vector2(576, 324)
+
+[node name="Marker2D3" type="Marker2D" parent="." unique_id=1410670242]
+position = Vector2(932.75, 324)

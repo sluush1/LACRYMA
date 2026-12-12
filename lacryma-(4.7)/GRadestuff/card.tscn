@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://0muqpjhc5kb4"]
+
+[ext_resource type="Script" uid="uid://n4r5r023nohd" path="res://GRadestuff/card.gd" id="1_m045m"]
+[ext_resource type="Texture2D" uid="uid://bsjf4q1djeypn" path="res://Art/bleedingtooth.png" id="1_vuson"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8gdag"]
+atlas = ExtResource("1_vuson")
+region = Rect2(16, 31.5, 70, 35)
+
+[node name="Card" type="Button" unique_id=2117512238]
+custom_minimum_size = Vector2(275, 430)
+custom_maximum_size = Vector2(275, 430)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 90.0
+offset_top = 118.0
+offset_right = -787.0
+offset_bottom = -100.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(137.5, 215)
+script = ExtResource("1_m045m")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=655694445]
+custom_minimum_size = Vector2(140, 148)
+custom_maximum_size = Vector2(140, 148)
+layout_mode = 0
+offset_left = 64.0
+offset_top = 33.0
+offset_right = 204.0
+offset_bottom = 181.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_8gdag")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="." unique_id=316218150]
+layout_mode = 0
+offset_right = 275.0
+offset_bottom = 45.0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 24
+text = "Bioluminescent Fungus"
+horizontal_alignment = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=115930680]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 182.0
+offset_right = 257.0
+offset_bottom = 410.0
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 22
+text = "Enemy attacks inflict bleed. While bleeding, you take more damage."
+horizontal_alignment = 1
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

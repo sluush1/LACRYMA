@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SkillStuff" format=3 uid="uid://d0bvjxe0a2xib"]
+
+[ext_resource type="Script" uid="uid://d0vdpjlgokob5" path="res://GRadestuff/skillStuff.gd" id="1_srpa3"]
+
+[resource]
+script = ExtResource("1_srpa3")
+title = "Smite"
+desc = "deal 50% of your attack to 3 enemies"
+dmg = 0.5
+targets = 3
+value = 2
+metadata/_custom_type_script = "uid://d0vdpjlgokob5"

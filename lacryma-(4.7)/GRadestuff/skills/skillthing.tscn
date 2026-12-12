@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bd677q0c45e3v"]
+
+[ext_resource type="Script" uid="uid://dd6pbdlm1ymud" path="res://GRadestuff/skills/skillthing.gd" id="1_ug2po"]
+
+[node name="Skillthing" type="Button" unique_id=876154601]
+custom_minimum_size = Vector2(199, 66)
+custom_maximum_size = Vector2(199, 66)
+offset_left = 236.0
+offset_top = 213.0
+offset_right = 435.0
+offset_bottom = 279.0
+theme_override_colors/font_color = Color(0.43529412, 0, 0.8509804, 1)
+theme_override_font_sizes/font_size = 33
+script = ExtResource("1_ug2po")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

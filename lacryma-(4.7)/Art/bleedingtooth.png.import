@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpphnmscvsshw"
-path="res://.godot/imported/pixil-frame-0 (42).png-31eccbe9d01b17ae0069ae741594b918.ctex"
+uid="uid://bsjf4q1djeypn"
+path="res://.godot/imported/bleedingtooth.png-cb15dc1a92eaa11dd533c4883da42d45.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Art/pixil-frame-0 (42).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (42).png-31eccbe9d01b17ae0069ae741594b918.ctex"]
+source_file="res://Art/bleedingtooth.png"
+dest_files=["res://.godot/imported/bleedingtooth.png-cb15dc1a92eaa11dd533c4883da42d45.ctex"]
 
 [params]
 

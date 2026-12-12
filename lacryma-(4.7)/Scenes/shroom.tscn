@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://lrc1todi8n8b"]
+
+[ext_resource type="Script" uid="uid://vlrgga8eh5uf" path="res://Code/shroom.gd" id="1_myc63"]
+[ext_resource type="Texture2D" uid="uid://0ekxu5xqyi4b" path="res://Art/shroom.png" id="2_b2kvh"]
+[ext_resource type="Script" uid="uid://b3i2ojjajmand" path="res://Code/hp_label.gd" id="3_t5y8l"]
+
+[node name="Enemy" type="Node2D" unique_id=21027197]
+script = ExtResource("1_myc63")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=723754771]
+position = Vector2(2.5780945, -38.578075)
+scale = Vector2(3.0484388, 3.0484388)
+texture = ExtResource("2_b2kvh")
+
+[node name="HPLabel" type="Label" parent="." unique_id=1839698860]
+offset_left = -34.0
+offset_top = -142.0
+offset_right = 6.0
+offset_bottom = -119.0
+text = "200"
+script = ExtResource("3_t5y8l")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1278932444]
+position = Vector2(-292, -592)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1738983544]
+polygon = PackedVector2Array(329, 591, 314, 551, 302, 544, 301, 535, 321, 510, 319, 498, 309, 493, 283, 484, 258, 484, 235, 500, 232, 519, 233, 540, 259, 545, 273, 544, 282, 556, 280, 594, 304, 566)
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

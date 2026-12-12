@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://lrb6cks0fso6"]
+
+[ext_resource type="Texture2D" uid="uid://618f6iohlcyb" path="res://Art/veiled.png" id="1_jfhoa"]
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://GRadestuff/gradestuff.gd" id="1_kegwb"]
+
+[resource]
+script = ExtResource("1_kegwb")
+title = "Veiled Lady"
+pic = ExtResource("1_jfhoa")
+desc = "10% chance to skip your turn."
+metadata/_custom_type_script = "uid://crh1sfkm4o10v"

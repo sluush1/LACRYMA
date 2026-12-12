@@ -50,7 +50,7 @@ func turn():
 	battle.ttext.text = ""
 	
 	if Manage.upgrades.has("Veiled Lady"):
-		if !randi_range(0,9):
+		if !randi_range(0,7):
 			await battle.say("Kinoko's turn was skipped")
 			battle.determineMeter()
 			return

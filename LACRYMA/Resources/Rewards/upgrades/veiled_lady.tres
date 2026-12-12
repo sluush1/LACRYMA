@@ -7,5 +7,5 @@
 script = ExtResource("1_kegwb")
 title = "Veiled Lady"
 pic = ExtResource("1_jfhoa")
-desc = "10% chance to skip your turn."
+desc = "Chance to skip your turn."
 metadata/_custom_type_script = "uid://crh1sfkm4o10v"

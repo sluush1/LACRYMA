@@ -5,7 +5,7 @@
 [resource]
 script = ExtResource("1_bd0mg")
 title = "Gust"
-desc = "30% damage to all enemies"
-dmg = 0.3
+desc = "40% damage to all enemies."
+dmg = 0.4
 value = 3
 metadata/_custom_type_script = "uid://d0vdpjlgokob5"

@@ -79,7 +79,7 @@ func _ready() -> void:
 			child.battle = self
 	EnemyList.append(phil);
 	await Manage.end
-	await say("battle start")
+	await say("Battle Start")
 	determineMeter()
 
 

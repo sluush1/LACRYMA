@@ -2,7 +2,7 @@ extends Node
 
 var world: Array[Node] = []
 var teer = 9
-var upgrades = ["Blue Pinkgill"]
+var upgrades = []
 var skills = ["Smite"]
 var maxhp = 600
 var health = maxhp

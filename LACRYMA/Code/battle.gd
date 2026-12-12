@@ -36,7 +36,7 @@ var cc;
 
 var burned = Color(1.0, 0.647, 0.0, 1.0)
 var vitalized = Color(0,1,0,1)
-var poison = Color("6f00d9")
+var poison = Color("a71faf")
 
 signal interact;
 signal selected;
@@ -135,7 +135,7 @@ func hurt(atk, amount: int, stat = null):
 	syke()
 	for i in targets.size():
 		if Manage.upgrades.has("Amethyst Deceiver"):
-			if !randi_range(0,4):
+			if !randi_range(0,3):
 				d = true
 				atk /= 2
 				say("Kinoko was deceived")
@@ -154,7 +154,8 @@ func hurt(atk, amount: int, stat = null):
 			await interact
 			if Manage.upgrades.has("Lattice Stinkhorn"):
 				phil.stats.append("poison")
-				statcolor("poison",phil)
+				#statcolor("poison",phil)
+				phil.poison += 1
 				await say("Kinoko was poisoned")
 		if d:
 			atk *= 2
@@ -226,7 +227,7 @@ func statcolor(stat, target):
 func endTurn(ent):
 	var change = randi_range(20,100)
 	if ent.stats.has("poison"):
-		var h = int(ent.health * (float(ent.stats.count("poison"))/100.0))
+		var h = int(Manage.maxhp * (float(ent.stats.count("poison"))/50.0))
 		ent.health -= h
 		await say(ent.nombre + " took " + str(h) + " damage from poison")
 		if ent.health <= 0:
@@ -270,12 +271,12 @@ func dead(ent):
 func eHurt(attacker, target, stat = null):
 	d = false
 	if Manage.upgrades.has("Bioluminescent Fungus"):
-		if !randi_range(0,4):
+		if !randi_range(0,3):
 			d = true
 			attacker.attack *= 2
 			say("The enemy dealt extra damage")
 			await interact
-	cc = attacker.attack * (1 + (float(phil.stats.count("bleed"))/100.0))
+	cc = attacker.attack * (1 + (float(phil.stats.count("bleed"))/15.0))
 	target.health -= cc;
 	target.health = roundi(target.health)
 	attacker.sprite.modulate = Color(1,0.8,0.8,1)
@@ -283,6 +284,7 @@ func eHurt(attacker, target, stat = null):
 	await interact
 	if Manage.upgrades.has("Bleeding Tooth"):
 		phil.stats.append("bleed")
+		phil.bleed += 1
 	if d:
 		attacker.attack /= 2
 		d = false

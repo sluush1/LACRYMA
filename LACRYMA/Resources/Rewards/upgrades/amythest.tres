@@ -7,5 +7,5 @@
 script = ExtResource("1_1gxwn")
 title = "Amethyst Deceiver"
 pic = ExtResource("1_8qtoe")
-desc = "20% chance to deal half damage."
+desc = "25% chance to deal half damage."
 metadata/_custom_type_script = "uid://crh1sfkm4o10v"

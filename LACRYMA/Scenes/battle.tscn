@@ -50,12 +50,41 @@ texture = ExtResource("3_f6xt6")
 script = ExtResource("4_qeyqd")
 
 [node name="philHP" type="Label" parent="." unique_id=97246231]
-offset_left = 148.0
-offset_top = 106.0
-offset_right = 208.0
-offset_bottom = 155.0
+offset_left = 146.0
+offset_top = 136.0
+offset_right = 206.0
+offset_bottom = 185.0
 theme_override_font_sizes/font_size = 35
 text = "200"
+
+[node name="bleed" type="Label" parent="." unique_id=1950898403]
+offset_left = 108.0
+offset_top = 137.0
+offset_right = 131.0
+offset_bottom = 167.0
+theme_override_colors/font_color = Color(0.66015625, 0.05642345, 0, 1)
+theme_override_font_sizes/font_size = 21
+text = "0"
+horizontal_alignment = 1
+
+[node name="poison" type="Label" parent="." unique_id=708434116]
+offset_left = 103.0
+offset_top = 162.0
+offset_right = 136.0
+offset_bottom = 192.0
+theme_override_colors/font_color = Color(0.65518427, 0.12302387, 0.6875, 1)
+theme_override_font_sizes/font_size = 21
+text = "0"
+horizontal_alignment = 1
+
+[node name="mana" type="Label" parent="." unique_id=1165644207]
+offset_left = 214.0
+offset_top = 150.0
+offset_right = 243.0
+offset_bottom = 180.0
+theme_override_colors/font_color = Color(0.29656523, 0.7643425, 1, 1)
+theme_override_font_sizes/font_size = 21
+text = "10"
 
 [node name="basicButton" type="Button" parent="." unique_id=689247743]
 offset_left = 12.0
@@ -116,15 +145,6 @@ position = Vector2(617, 211)
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=61812199]
 stream = ExtResource("14_xkp4y")
 autoplay = true
-
-[node name="mana" type="Label" parent="." unique_id=1165644207]
-offset_left = 169.0
-offset_top = 150.0
-offset_right = 209.0
-offset_bottom = 180.0
-theme_override_colors/font_color = Color(0.29656523, 0.7643425, 1, 1)
-theme_override_font_sizes/font_size = 21
-text = "10"
 
 [node name="storageButton" type="Node2D" parent="." unique_id=1664127588]
 

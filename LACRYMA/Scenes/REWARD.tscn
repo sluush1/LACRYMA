@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dtxv4qdom04sj"]
 
-[ext_resource type="Script" uid="uid://b00yvgvscotxw" path="res://Scenes/reward.gd" id="1_rvjx5"]
+[ext_resource type="Script" uid="uid://b00yvgvscotxw" path="res://Code/reward.gd" id="1_rvjx5"]
 [ext_resource type="PackedScene" uid="uid://bssacm6l3tmq3" path="res://Scenes/skill.tscn" id="2_qlowg"]
 [ext_resource type="PackedScene" uid="uid://c7yf2ctddr64l" path="res://Scenes/upgrade.tscn" id="3_dqqhb"]
 [ext_resource type="PackedScene" uid="uid://dx617wawc1l4w" path="res://Scenes/stat.tscn" id="4_86eyv"]

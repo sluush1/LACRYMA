@@ -15,9 +15,6 @@ extends Node2D
 
 @export var button: PackedScene
 
-
-@export var upgrades: Array[Upgrade] = []
-
 var jekyll : Tween;
 var mx = 100;
 var select = false;
@@ -67,7 +64,7 @@ func _ready() -> void:
 		chihiro.battle = self
 	for i in clampi(Manage.skills.size(),0,4):
 		var newSkill = button.instantiate()
-		var sk = load("res://GRadestuff/skills/" + Manage.skills[i].to_lower().replace(" ","_")+".tres")
+		var sk = load("res://Resources/Rewards/skills/" + Manage.skills[i].to_lower().replace(" ","_")+".tres")
 		add_child(newSkill)
 		newSkill.title = sk.title
 		newSkill.text = sk.title
@@ -254,8 +251,6 @@ func endTurn(ent):
 			await interact
 		if tainer.get_child_count() > 0 and phil.health > 0:
 			determineMeter()
-func upgrade(new_upgrade: Upgrade):
-	upgrades.append(new_upgrade)
 	
 func addSkill():
 	pass

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bd677q0c45e3v"]
 
-[ext_resource type="Script" uid="uid://dd6pbdlm1ymud" path="res://GRadestuff/skills/skillthing.gd" id="1_ug2po"]
+[ext_resource type="Script" uid="uid://dd6pbdlm1ymud" path="res://Code/skillthing.gd" id="1_ug2po"]
 
 [node name="Skillthing" type="Button" unique_id=876154601]
 custom_minimum_size = Vector2(199, 66)

@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="GradeStuff" format=3 uid="uid://jwjaiqh8562p"]
 
-[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://GRadestuff/gradestuff.gd" id="1_1gxwn"]
+[ext_resource type="Script" uid="uid://crh1sfkm4o10v" path="res://Code/gradestuff.gd" id="1_1gxwn"]
 [ext_resource type="Texture2D" uid="uid://jujvmo3wenis" path="res://Art/deceiver.png" id="1_8qtoe"]
 
 [resource]

@@ -58,7 +58,7 @@ func turn():
 func dead():
 	if !Manage.upgrades.has("Scarlet Pouch"):
 		if Manage.teer != 0:	
-			await battle.say("you lose")
+			await battle.say("You Lose")
 			get_tree().quit()
 		else:
 			await battle.say("You Win!")
